@@ -1,0 +1,497 @@
+{
+  "common": {
+    "appName": "WashDesk",
+    "tagline": "Kitabu cha car wash, jumla na M-Pesa mahali pamoja",
+    "close": "Funga",
+    "cancel": "Ghairi",
+    "save": "Hifadhi",
+    "continue": "Endelea",
+    "back": "Rudi",
+    "next": "Inayofuata",
+    "retry": "Jaribu tena",
+    "loading": "Inapakia…",
+    "search": "Tafuta",
+    "add": "Ongeza",
+    "remove": "Ondoa",
+    "edit": "Hariri",
+    "delete": "Futa",
+    "confirm": "Thibitisha",
+    "optional": "Si lazima",
+    "skip": "Ruka",
+    "done": "Imekamilika",
+    "signOut": "Ondoka",
+    "goHome": "Nenda kwenye ukurasa wangu"
+  },
+  "roles": {
+    "owner": "Mmiliki",
+    "manager": "Meneja",
+    "clerk": "Karani",
+    "super_admin": "Msimamizi wa jukwaa"
+  },
+  "nav": {
+    "main": "Menyu kuu",
+    "dashboard": "Nyumbani",
+    "entries": "Maingizo ya siku",
+    "entriesShort": "Maingizo",
+    "import": "Picha ya kitabu",
+    "reconcile": "Ulinganisho wa M-Pesa",
+    "reconcileShort": "Linganisha",
+    "washers": "Waoshaji",
+    "expenses": "Matumizi",
+    "reports": "Ripoti",
+    "customers": "Wateja",
+    "audit": "Kumbukumbu za mabadiliko",
+    "closeDay": "Funga siku",
+    "settings": "Mipangilio",
+    "more": "Zaidi",
+    "tenants": "Biashara",
+    "metrics": "Takwimu",
+    "featureFlags": "Vipengele",
+    "platform": "Jukwaa"
+  },
+  "settings": {
+    "title": "Mipangilio",
+    "sections": {
+      "services": "Huduma na bei",
+      "washers": "Waoshaji na malipo",
+      "users": "Watumiaji na majukumu",
+      "branches": "Matawi",
+      "notifications": "Arifa",
+      "mpesa": "M-Pesa",
+      "billing": "Malipo ya usajili",
+      "language": "Lugha"
+    },
+    "languageForm": {
+      "description": "Chagua lugha na mwonekano wa WashDesk kwenye kifaa hiki.",
+      "language": "Lugha ya programu",
+      "saved": "Mipangilio imehifadhiwa."
+    }
+  },
+  "pwa": {
+    "updateAvailable": "Toleo jipya la WashDesk liko tayari.",
+    "reload": "Sasisha sasa",
+    "offlineReady": "WashDesk iko tayari kufanya kazi bila mtandao."
+  },
+  "shell": {
+    "skipToContent": "Ruka hadi maudhui",
+    "searchPlaceholder": "Tafuta namba ya gari, mf. KDA 123X",
+    "searchLabel": "Tafuta maingizo kwa namba ya gari",
+    "notifications": "Arifa",
+    "noNotificationsTitle": "Hakuna arifa mpya",
+    "noNotificationsBody": "Tofauti za malipo na siku ambazo hazijafungwa zitaonekana hapa.",
+    "language": "Lugha",
+    "theme": "Mandhari",
+    "themeLight": "Mwanga",
+    "themeDark": "Giza",
+    "themeSystem": "Kama simu",
+    "switchBranch": "Badilisha tawi",
+    "switchWorkspace": "Car wash na tawi",
+    "currentBranch": "Tawi la sasa: {{branch}}",
+    "addCarWash": "Ongeza car wash nyingine",
+    "account": "Akaunti",
+    "userMenu": "Menyu ya akaunti",
+    "dateRange": "Kipindi",
+    "range": {
+      "today": "Leo",
+      "yesterday": "Jana",
+      "last7": "Siku 7 zilizopita",
+      "thisMonth": "Mwezi huu"
+    },
+    "moreTitle": "Zaidi",
+    "platformBadge": "Jukwaa"
+  },
+  "network": {
+    "offlineBanner": "Huna mtandao. Maingizo yanahifadhiwa kwenye simu hii na yatatumwa ukirudi mtandaoni.",
+    "offline": "Nje ya mtandao",
+    "backOnline": "Umerudi mtandaoni"
+  },
+  "errors": {
+    "title": "Kuna hitilafu",
+    "unauthorized": "Muda wako umeisha. Tafadhali ingia tena.",
+    "forbidden": "Huna ruhusa ya kufanya hivyo.",
+    "not_found": "Hatukupata ulichotafuta.",
+    "invalid_phone": "Weka nambari sahihi ya simu ya Kenya.",
+    "invalid_otp": "Msimbo si sahihi. Angalia SMS ujaribu tena.",
+    "otp_expired": "Msimbo umeisha muda. Omba mpya.",
+    "validation": "Baadhi ya taarifa si sahihi.",
+    "conflict": "Mtu mwingine amebadilisha hii. Pakia upya ujaribu tena.",
+    "network": "Hatuwezi kufikia seva. Angalia mtandao wako.",
+    "unknown": "Hitilafu isiyotarajiwa. Tafadhali jaribu tena.",
+    "notFoundTitle": "Ukurasa haupatikani",
+    "notFoundBody": "Ukurasa unaotafuta haupo au umehamishwa."
+  },
+  "validation": {
+    "required": "Sehemu hii inahitajika.",
+    "date": "Weka tarehe sahihi.",
+    "time": "Weka saa kama 14:30.",
+    "amount": "Weka kiasi kwa KES.",
+    "wholeShillings": "Tumia shilingi kamili, bila senti.",
+    "nonNegative": "Kiasi hakiwezi kuwa hasi.",
+    "positive": "Kiasi lazima kiwe zaidi ya sifuri.",
+    "minChars2": "Weka angalau herufi 2.",
+    "minChars3": "Weka angalau herufi 3.",
+    "percentRange": "Asilimia iwe kati ya 0 na 100.",
+    "plate": "Weka namba ya gari.",
+    "phone": "Weka nambari sahihi ya simu, mf. 0712 345 678.",
+    "otp": "Weka tarakimu zote 6.",
+    "atLeastOneService": "Ongeza angalau huduma moja.",
+    "atLeastOneWasher": "Ongeza angalau mwoshaji mmoja.",
+    "maxPrice": "Bei hiyo inaonekana kubwa mno."
+  },
+  "auth": {
+    "loginTitle": "Ingia",
+    "loginSubtitle": "Weka nambari yako ya simu. Tutakutumia msimbo wa tarakimu 6 kwa SMS.",
+    "phoneLabel": "Nambari ya simu",
+    "phonePrefix": "+254",
+    "phonePlaceholder": "712 345 678",
+    "sendCode": "Tuma msimbo",
+    "sendingCode": "Inatuma msimbo…",
+    "otpTitle": "Weka msimbo",
+    "otpSentTo": "Tumetuma msimbo wa tarakimu 6 kwa {{phone}}.",
+    "otpLabel": "Msimbo wa tarakimu 6",
+    "verify": "Thibitisha na uingie",
+    "verifying": "Inakagua msimbo…",
+    "resend": "Tuma msimbo tena",
+    "resendIn": "Tuma tena baada ya sekunde {{seconds}}",
+    "codeResent": "Msimbo mpya unakuja.",
+    "changeNumber": "Badilisha nambari",
+    "demoTitle": "Akaunti za majaribio",
+    "demoHint": "Msimbo ni 123456 kwa kila nambari. Nambari nyingine yoyote inaanzisha car wash mpya.",
+    "demoUse": "Tumia {{name}}",
+    "welcomeBack": "Karibu, {{name}}",
+    "signedOut": "Umetoka.",
+    "checkingSession": "Inakagua kuingia kwako…"
+  },
+  "onboarding": {
+    "title": "Weka car wash yako",
+    "subtitle": "Hatua nne fupi. Unaweza kubadilisha kila kitu baadaye kwenye Mipangilio.",
+    "stepOf": "Hatua {{current}} kati ya {{total}}",
+    "steps": {
+      "business": "Car wash yako",
+      "services": "Huduma na bei",
+      "washers": "Waoshaji",
+      "clerk": "Alika karani"
+    },
+    "ownerName": "Jina lako",
+    "ownerNamePlaceholder": "mf. Grace Wanjiku",
+    "businessName": "Jina la car wash",
+    "businessNamePlaceholder": "mf. Sparkle Auto Spa",
+    "branchName": "Jina la tawi",
+    "branchNamePlaceholder": "mf. Westlands",
+    "location": "Mahali",
+    "locationPlaceholder": "mf. Waiyaki Way, Nairobi",
+    "servicesHelp": "Hizi zitaonekana kama vitufe vya haraka wakati wa kuingiza magari.",
+    "serviceName": "Huduma",
+    "servicePrice": "Bei (KES)",
+    "addService": "Ongeza huduma",
+    "removeService": "Ondoa {{name}}",
+    "washersHelp": "Waoshaji hawatumii programu. Malipo yao yanahesabiwa kutoka magari wanayoosha.",
+    "washerName": "Jina la mwoshaji",
+    "payType": "Aina ya malipo",
+    "payTypes": {
+      "per_car": "Kwa kila gari",
+      "percentage": "Asilimia",
+      "flat": "Mshahara"
+    },
+    "amountPerCar": "KES kwa kila gari",
+    "percent": "Asilimia ya bei ya kuosha",
+    "salary": "Mshahara (KES)",
+    "period": "Kila",
+    "periods": {
+      "day": "Siku",
+      "week": "Wiki",
+      "month": "Mwezi"
+    },
+    "addWasher": "Ongeza mwoshaji",
+    "removeWasher": "Ondoa {{name}}",
+    "clerkHelp": "Karani huingiza kitabu mwisho wa siku. Ataingia kwa nambari hii.",
+    "clerkName": "Jina la karani",
+    "clerkPhone": "Nambari ya simu ya karani",
+    "inviteClerk": "Alika karani sasa",
+    "finish": "Maliza kuweka",
+    "creating": "Inaweka…",
+    "created": "{{name}} iko tayari."
+  },
+  "guard": {
+    "forbiddenTitle": "Huna ruhusa ya kufungua ukurasa huu",
+    "forbiddenBody": "Jukumu lako ({{role}}) haliwezi kufungua ukurasa huu. Muulize mmiliki kama unahitaji ruhusa."
+  },
+  "placeholder": {
+    "body": "Ukurasa huu ni sehemu ya hatua ya {{step}} ya mpango wa ujenzi.",
+    "next": "Menyu, ulinzi wa majukumu na mpangilio tayari vimeunganishwa."
+  },
+  "pages": {
+    "dashboard": "Muhtasari",
+    "entries": "Maingizo ya siku",
+    "import": "Ingiza kutoka picha ya kitabu",
+    "reconcile": "Ulinganisho wa M-Pesa",
+    "washers": "Waoshaji na kamisheni",
+    "washerDetail": "Maelezo ya mwoshaji",
+    "expenses": "Matumizi",
+    "reports": "Ripoti",
+    "customers": "Wateja na zawadi",
+    "audit": "Kumbukumbu za mabadiliko",
+    "closeDay": "Funga siku",
+    "platformTenants": "Biashara",
+    "platformTenantDetail": "Maelezo ya biashara",
+    "platformMetrics": "Takwimu za jukwaa",
+    "platformFlags": "Vipengele"
+  },
+  "states": {
+    "emptyTitle": "Bado hakuna kitu hapa",
+    "loadingLabel": "Inapakia maudhui"
+  },
+  "status": {
+    "cash": "Taslimu",
+    "mpesa": "M-Pesa",
+    "matched": "Imelingana",
+    "paid": "Imelipwa",
+    "unpaid": "Haijalipwa",
+    "pending": "Inasubiri",
+    "lowConfidence": "Kagua hii",
+    "mismatch": "Haifanani",
+    "error": "Hitilafu",
+    "synced": "Imesawazishwa",
+    "offline": "Nje ya mtandao",
+    "closed": "Imefungwa",
+    "open": "Wazi"
+  },
+  "plans": {
+    "names": {
+      "starter": "Starter",
+      "pro": "Pro",
+      "multi_branch": "Matawi mengi"
+    },
+    "branchLimit_one": "Tawi {{count}}",
+    "branchLimit_other": "Hadi matawi {{count}}",
+    "features": {
+      "entries": "Maingizo ya siku, hata bila mtandao",
+      "reconcile": "Ulinganisho wa M-Pesa",
+      "commissions": "Kamisheni za waoshaji",
+      "closing": "Kufunga siku na kuhesabu pesa",
+      "photoImport": "Kuingiza kwa picha ya kitabu",
+      "reports": "Ripoti, pakua CSV na PDF",
+      "whatsapp": "Tuma muhtasari kwa WhatsApp",
+      "loyalty": "Zawadi kwa wateja",
+      "multiBranch": "Matawi kadhaa kwenye akaunti moja",
+      "auditApprovals": "Idhini ya mmiliki kwa mabadiliko ya siku zilizofungwa"
+    }
+  },
+  "landing": {
+    "meta": {
+      "title": "WashDesk | Usimamizi wa car wash uliotengenezwa kwa Kenya",
+      "description": "Geuza kitabu cha karatasi kuwa jumla sahihi, kamisheni za moja kwa moja na ulinganisho wa M-Pesa. Mwezi wa kwanza ni bure."
+    },
+    "nav": {
+      "label": "Sehemu za ukurasa",
+      "features": "Vipengele",
+      "howItWorks": "Jinsi inavyofanya kazi",
+      "pricing": "Bei",
+      "faq": "Maswali",
+      "login": "Ingia",
+      "startFree": "Anza mwezi wa bure",
+      "dashboard": "Nenda kwenye dashibodi",
+      "menu": "Fungua menyu"
+    },
+    "hero": {
+      "eyebrow": "Imetengenezwa kwa car wash za Kenya",
+      "title": "Acha kufanya hesabu za kitabu cha car wash kwa mkono",
+      "body": "Endelea kutumia kitabu ambacho waoshaji wako wanatumia. WashDesk inakigeuza kuwa jumla sahihi za siku, kamisheni za waoshaji na ulinganisho wa M-Pesa, tayari kwenye simu yako.",
+      "primaryCta": "Anza mwezi wa bure",
+      "whatsappCta": "Ongea nasi WhatsApp",
+      "note": "Mwezi wa kwanza ni bure. Kadi haihitajiki. Lipa kwa M-Pesa ukiwa tayari.",
+      "whatsappMessage": "Habari WashDesk, ningependa kujua zaidi kuhusu mwezi wa bure kwa car wash yangu."
+    },
+    "preview": {
+      "label": "Mfano wa dashibodi ya mmiliki wa WashDesk",
+      "branch": "Sparkle Auto Spa · Westlands",
+      "today": "Leo",
+      "revenue": "Mapato",
+      "vsYesterday": "{{value}} ukilinganisha na jana",
+      "cars": "Magari yaliyooshwa",
+      "cash": "Taslimu",
+      "mpesa": "M-Pesa",
+      "alertTitle": "M-Pesa imepungua {{amount}}",
+      "alertBody": "KCB 456Y imeandikwa M-Pesa lakini hakuna malipo yaliyofika.",
+      "closeDay": "Funga siku"
+    },
+    "problem": {
+      "eyebrow": "Kitabu cha karatasi si tatizo",
+      "title": "Kazi inayofuata baada ya kitabu ndiyo tatizo",
+      "body": "Wakati wa kufunga, mtu bado lazima ajumlishe kila mstari, ahesabu malipo ya kila mwoshaji na kulinganisha kitabu na M-Pesa. Mstari mmoja ukikosekana, pesa unayotarajia inabadilika.",
+      "items": {
+        "totals": {
+          "title": "Jumla za siku zinachukua muda",
+          "body": "Kujumlisha mistari mingi iliyoandikwa kwa mkono kwa kikokotoo ni polepole na ni rahisi kukosea."
+        },
+        "mpesa": {
+          "title": "Tofauti za M-Pesa zinajificha kwenye taarifa",
+          "body": "Gari linaweza kuandikwa M-Pesa hata kama malipo hayakufika kwenye till yako."
+        },
+        "commissions": {
+          "title": "Malipo ya waoshaji yanaleta mabishano",
+          "body": "Hesabu za kwa gari, asilimia na mshahara hazipaswi kutegemea daftari la mtu mmoja."
+        }
+      }
+    },
+    "how": {
+      "title": "Jinsi inavyofanya kazi",
+      "subtitle": "Hakuna kinachobadilika kwa waoshaji. WashDesk inaanza wakati kitabu cha siku kiko tayari.",
+      "steps": {
+        "book": {
+          "title": "Waoshaji wanaandika kwenye kitabu",
+          "body": "Wanaandika namba ya gari, huduma, bei, mwoshaji na njia ya malipo kama wanavyofanya sasa."
+        },
+        "enter": {
+          "title": "Karani anaingiza siku",
+          "body": "Ingiza kila gari kwa vitufe vikubwa na vya haraka au piga picha ya ukurasa wa kitabu ukague. Inafanya kazi bila mtandao."
+        },
+        "review": {
+          "title": "Unaona picha kamili",
+          "body": "Ona mapato, pesa inayotarajiwa, kamisheni na kila tatizo la M-Pesa, kisha funga na ufunge siku."
+        }
+      }
+    },
+    "features": {
+      "title": "Jibu moja wazi mwisho wa kila siku",
+      "subtitle": "WashDesk inafanya hesabu na ukaguzi unaofanyika baada ya kufunga.",
+      "items": {
+        "commissions": {
+          "title": "Kamisheni za moja kwa moja",
+          "body": "Hesabu malipo ya kwa gari, asilimia au mshahara kwa kila mwoshaji, pamoja na historia ya malipo."
+        },
+        "reconcile": {
+          "title": "Ulinganisho wa M-Pesa",
+          "body": "Pakia taarifa ya till au paybill. WashDesk inalinganisha malipo na magari na kutenga matatizo."
+        },
+        "whatsapp": {
+          "title": "Muhtasari wa siku wa WhatsApp",
+          "body": "Tuma mapato, magari, taslimu, M-Pesa na matatizo kwa muhtasari ulio tayari kwa WhatsApp."
+        },
+        "photo": {
+          "title": "Kusoma picha ya kitabu",
+          "body": "Piga picha ya ukurasa, kagua sehemu zisizo na uhakika na ongeza mistari iliyothibitishwa kwenye siku."
+        },
+        "audit": {
+          "title": "Kumbukumbu ya ukaguzi",
+          "body": "Ona nani alibadilisha kila thamani. Mabadiliko ya siku iliyofungwa yanahitaji idhini ya mmiliki."
+        },
+        "offline": {
+          "title": "Inafanya kazi bila mtandao",
+          "body": "Karani anaweza kuendelea kuingiza magari bila mtandao. Maingizo yanatumwa mtandao ukirudi."
+        }
+      }
+    },
+    "audience": {
+      "eyebrow": "Mfumo mmoja, mwonekano sahihi kwa kila mtu",
+      "title": "Imetengenezwa kwa jinsi car wash inavyoendeshwa",
+      "body": "Waoshaji wanabaki kwenye karatasi. Wafanyakazi wanaona skrini wanazohitaji tu, na mmiliki anabaki na udhibiti.",
+      "items": {
+        "owner": {
+          "title": "Mmiliki",
+          "body": "Kagua kila tawi kwa simu, idhinisha mabadiliko ya siku zilizofungwa na uone faida baada ya matumizi na kamisheni."
+        },
+        "manager": {
+          "title": "Meneja",
+          "body": "Linganisha M-Pesa, simamia waoshaji, matumizi, wateja na ripoti bila kugusa malipo ya usajili."
+        },
+        "clerk": {
+          "title": "Karani",
+          "body": "Ingiza kitabu haraka hata bila mtandao, linganisha siku na ukamilishe hesabu ya taslimu."
+        }
+      }
+    },
+    "pricing": {
+      "title": "Bei rahisi za kila mwezi kwa KES",
+      "subtitle": "Mwezi wa kwanza ni bure kwa kila mpango. Kadi haihitajiki.",
+      "perMonth": "kwa mwezi",
+      "firstMonth": "Mwezi wa kwanza bure",
+      "popular": "Unaopendwa zaidi",
+      "choose": "Anza {{plan}} bure",
+      "everythingIn": "Kila kitu kwenye {{plan}}, pamoja na:"
+    },
+    "faq": {
+      "title": "Maswali yanayoulizwa mara kwa mara",
+      "subtitle": "Majibu ya moja kwa moja kabla uanze.",
+      "items": {
+        "paper": {
+          "question": "Je, lazima tuache kutumia kitabu cha karatasi?",
+          "answer": "Hapana. Waoshaji wanaendelea kutumia kitabu. Karani anaingiza mistari ya siku baadaye, au anakagua mistari iliyosomwa kutoka picha ya ukurasa."
+        },
+        "washers": {
+          "question": "Je, waoshaji wanahitaji simu au akaunti?",
+          "answer": "Hapana. Waoshaji ni rekodi kwenye WashDesk, si watumiaji wa programu. Mmiliki, mameneja na makarani pekee ndio wanaingia."
+        },
+        "offline": {
+          "question": "Nini kinatokea mtandao unapokatika?",
+          "answer": "Maingizo ya siku yanahifadhiwa kwanza kwenye simu ya karani. Yanatumwa yenyewe mtandao ukirudi."
+        },
+        "mpesa": {
+          "question": "Ulinganisho wa M-Pesa unafanyaje kazi?",
+          "answer": "Pakia faili la CSV kutoka till au paybill. WashDesk inalinganisha kiasi, muda na rejeleo la simu au gari, kisha inaweka vilivyo na utata kwenye Matatizo ili vikaguliwe."
+        },
+        "pricing": {
+          "question": "Ninalipa lini?",
+          "answer": "Mwezi wako wa kwanza ni bure. Baada ya hapo, chagua mpango wa kila mwezi na ulipe kwa KES kupitia M-Pesa. Kadi haihitajiki."
+        },
+        "branches": {
+          "question": "Naweza kusimamia matawi zaidi ya moja?",
+          "answer": "Ndiyo. Mpango wa Matawi mengi unaweka matawi yote chini ya akaunti moja ya mmiliki, pamoja na kibadilisha tawi na ripoti za kila tawi."
+        }
+      }
+    },
+    "cta": {
+      "title": "Jua kwa uhakika siku ya leo iliendaje",
+      "body": "Anza mwezi wako wa bure na uweke huduma, bei na waoshaji kwa takriban dakika tano.",
+      "button": "Anza mwezi wa bure",
+      "whatsapp": "Tuulize WhatsApp"
+    },
+    "lead": {
+      "title": "Anza mwezi wako wa bure",
+      "body": "Tuambie kuhusu car wash yako. Tutawasiliana nawe kukusaidia kuweka tawi la kwanza.",
+      "name": "Jina lako",
+      "namePlaceholder": "Grace Wanjiku",
+      "carWash": "Jina la car wash",
+      "carWashPlaceholder": "Sparkle Auto Spa",
+      "phone": "Nambari ya simu",
+      "phonePlaceholder": "0712 345 678",
+      "branches": "Idadi ya matawi",
+      "branchesError": "Weka idadi kati ya 1 na 50.",
+      "submit": "Omba mwezi wa bure",
+      "submitting": "Inatuma ombi…",
+      "privacy": "Kwa kutuma, unakubali WashDesk iwasiliane nawe kuhusu kuweka akaunti yako.",
+      "successTitle": "Ombi lako limepokelewa",
+      "successBody": "Asante, {{name}}. Tutapiga simu {{phone}} kukusaidia kuweka {{carWash}}.",
+      "another": "Tuma car wash nyingine",
+      "error": "Hatukuweza kuhifadhi ombi lako. Kagua maelezo ujaribu tena."
+    },
+    "footer": {
+      "tagline": "Kitabu cha car wash, jumla na M-Pesa mahali pamoja.",
+      "contact": "Wasiliana nasi",
+      "privacy": "Sera ya faragha",
+      "terms": "Masharti",
+      "language": "Lugha",
+      "rights": "© {{year}} WashDesk. Imetengenezwa kwa car wash za Kenya."
+    },
+    "legal": {
+      "back": "Rudi WashDesk",
+      "updated": "Ilisasishwa mwisho: 20 Desemba 2026",
+      "privacyTitle": "Sera ya faragha",
+      "privacyIntro": "WashDesk inahifadhi taarifa za biashara zinazohitajika kuendesha car wash yako, pamoja na wafanyakazi, maingizo, malipo, matumizi na maelezo ya wateja unayochagua kuongeza.",
+      "privacyDataTitle": "Taarifa tunazokusanya",
+      "privacyDataBody": "Tunakusanya maelezo ya akaunti na biashara, rekodi za uendeshaji zinazoingizwa na timu yako, taarifa za kifaa na usawazishaji, na maelezo ya mawasiliano yaliyotumwa kupitia tovuti hii.",
+      "privacyUseTitle": "Jinsi tunavyozitumia",
+      "privacyUseBody": "Tunatumia taarifa hizi kutoa WashDesk, kuhesabu ripoti, kusawazisha maingizo ya bila mtandao, kulinda huduma, kutoa msaada na kuwasiliana na watu wanaoomba mwezi wa bure.",
+      "privacyControlTitle": "Udhibiti wako",
+      "privacyControlBody": "Unaweza kusasisha rekodi za biashara kwenye programu na kutuomba kutoa au kufuta data ya akaunti yako. Mabadiliko ya siku zilizofungwa yanabaki kwenye kumbukumbu ya ukaguzi.",
+      "termsTitle": "Masharti ya huduma",
+      "termsIntro": "Masharti haya yanaongoza matumizi yako ya WashDesk wakati wa mwezi wa bure na kwenye mpango wa kulipia.",
+      "termsServiceTitle": "Kutumia huduma",
+      "termsServiceBody": "Unawajibika kwa maingizo sahihi, ruhusa ya watumiaji na kukagua matatizo ya ulinganisho kabla ya kufunga siku. WashDesk inasaidia rekodi zako lakini haibadilishi taarifa ya benki au M-Pesa.",
+      "termsBillingTitle": "Mwezi wa bure na malipo",
+      "termsBillingBody": "Mwezi wa kwanza ni bure. Kuendelea kutumia kunahitaji mpango wa kulipia kila mwezi kwa KES. Vikomo vya mpango, pamoja na idadi ya matawi, vinatumika.",
+      "termsAvailabilityTitle": "Upatikanaji na data",
+      "termsAvailabilityBody": "Tunafanya kazi kuweka WashDesk ipatikane na kusawazisha rekodi za bila mtandao kwa usalama. Unapaswa kuhifadhi rekodi za chanzo na ripoti unazohitaji kwa sheria, kodi au biashara yako."
+    }
+  }
+}

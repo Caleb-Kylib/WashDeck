@@ -1,0 +1,497 @@
+{
+  "common": {
+    "appName": "WashDesk",
+    "tagline": "Car wash books, totals and M-Pesa in one place",
+    "close": "Close",
+    "cancel": "Cancel",
+    "save": "Save",
+    "continue": "Continue",
+    "back": "Back",
+    "next": "Next",
+    "retry": "Try again",
+    "loading": "Loading…",
+    "search": "Search",
+    "add": "Add",
+    "remove": "Remove",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "optional": "Optional",
+    "skip": "Skip",
+    "done": "Done",
+    "signOut": "Sign out",
+    "goHome": "Go to my home screen"
+  },
+  "roles": {
+    "owner": "Owner",
+    "manager": "Manager",
+    "clerk": "Clerk",
+    "super_admin": "Platform admin"
+  },
+  "nav": {
+    "main": "Main navigation",
+    "dashboard": "Home",
+    "entries": "Daily entries",
+    "entriesShort": "Entries",
+    "import": "Book photo",
+    "reconcile": "M-Pesa reconciliation",
+    "reconcileShort": "Reconcile",
+    "washers": "Washers",
+    "expenses": "Expenses",
+    "reports": "Reports",
+    "customers": "Customers",
+    "audit": "Audit log",
+    "closeDay": "Close day",
+    "settings": "Settings",
+    "more": "More",
+    "tenants": "Tenants",
+    "metrics": "Metrics",
+    "featureFlags": "Feature flags",
+    "platform": "Platform"
+  },
+  "settings": {
+    "title": "Settings",
+    "sections": {
+      "services": "Services and prices",
+      "washers": "Washers and pay",
+      "users": "Users and roles",
+      "branches": "Branches",
+      "notifications": "Notifications",
+      "mpesa": "M-Pesa",
+      "billing": "Billing",
+      "language": "Language"
+    },
+    "languageForm": {
+      "description": "Choose the language and look of WashDesk on this device.",
+      "language": "App language",
+      "saved": "Settings saved."
+    }
+  },
+  "pwa": {
+    "updateAvailable": "A new version of WashDesk is ready.",
+    "reload": "Update now",
+    "offlineReady": "WashDesk is ready to work offline."
+  },
+  "shell": {
+    "skipToContent": "Skip to main content",
+    "searchPlaceholder": "Search plate, e.g. KDA 123X",
+    "searchLabel": "Search entries by plate",
+    "notifications": "Notifications",
+    "noNotificationsTitle": "You're all caught up",
+    "noNotificationsBody": "Mismatches and pending day closings will show here.",
+    "language": "Language",
+    "theme": "Theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeSystem": "System",
+    "switchBranch": "Switch branch",
+    "switchWorkspace": "Car wash and branch",
+    "currentBranch": "Current branch: {{branch}}",
+    "addCarWash": "Add another car wash",
+    "account": "Account",
+    "userMenu": "Account menu",
+    "dateRange": "Date range",
+    "range": {
+      "today": "Today",
+      "yesterday": "Yesterday",
+      "last7": "Last 7 days",
+      "thisMonth": "This month"
+    },
+    "moreTitle": "More",
+    "platformBadge": "Platform"
+  },
+  "network": {
+    "offlineBanner": "You're offline. Entries are saved on this phone and will sync when you reconnect.",
+    "offline": "Offline",
+    "backOnline": "Back online"
+  },
+  "errors": {
+    "title": "Something went wrong",
+    "unauthorized": "Your session has ended. Please sign in again.",
+    "forbidden": "You don't have permission to do that.",
+    "not_found": "We couldn't find that.",
+    "invalid_phone": "Enter a valid Kenyan mobile number.",
+    "invalid_otp": "That code is not correct. Check the SMS and try again.",
+    "otp_expired": "That code has expired. Request a new one.",
+    "validation": "Some details are not valid.",
+    "conflict": "Someone else changed this. Reload and try again.",
+    "network": "Can't reach the server. Check your connection.",
+    "unknown": "Unexpected error. Please try again.",
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "The page you're looking for doesn't exist or has moved."
+  },
+  "validation": {
+    "required": "This field is required.",
+    "date": "Enter a valid date.",
+    "time": "Enter a time like 14:30.",
+    "amount": "Enter an amount in KES.",
+    "wholeShillings": "Use whole shillings, no cents.",
+    "nonNegative": "Amount can't be negative.",
+    "positive": "Amount must be more than zero.",
+    "minChars2": "Enter at least 2 characters.",
+    "minChars3": "Enter at least 3 characters.",
+    "percentRange": "Percentage must be between 0 and 100.",
+    "plate": "Enter a number plate.",
+    "phone": "Enter a valid Kenyan mobile number, e.g. 0712 345 678.",
+    "otp": "Enter all 6 digits.",
+    "atLeastOneService": "Add at least one service.",
+    "atLeastOneWasher": "Add at least one washer.",
+    "maxPrice": "That price looks too high."
+  },
+  "auth": {
+    "loginTitle": "Sign in",
+    "loginSubtitle": "Enter your phone number. We'll send you a 6-digit code by SMS.",
+    "phoneLabel": "Phone number",
+    "phonePrefix": "+254",
+    "phonePlaceholder": "712 345 678",
+    "sendCode": "Send code",
+    "sendingCode": "Sending code…",
+    "otpTitle": "Enter the code",
+    "otpSentTo": "We sent a 6-digit code to {{phone}}.",
+    "otpLabel": "6-digit code",
+    "verify": "Verify and sign in",
+    "verifying": "Checking code…",
+    "resend": "Resend code",
+    "resendIn": "Resend code in {{seconds}}s",
+    "codeResent": "A new code is on its way.",
+    "changeNumber": "Change number",
+    "demoTitle": "Demo accounts",
+    "demoHint": "The code is 123456 for every number. Any other number starts a new car wash.",
+    "demoUse": "Use {{name}}",
+    "welcomeBack": "Welcome, {{name}}",
+    "signedOut": "You've signed out.",
+    "checkingSession": "Checking your session…"
+  },
+  "onboarding": {
+    "title": "Set up your car wash",
+    "subtitle": "Four quick steps. You can change everything later in Settings.",
+    "stepOf": "Step {{current}} of {{total}}",
+    "steps": {
+      "business": "Your car wash",
+      "services": "Services and prices",
+      "washers": "Washers",
+      "clerk": "Invite a clerk"
+    },
+    "ownerName": "Your name",
+    "ownerNamePlaceholder": "e.g. Grace Wanjiku",
+    "businessName": "Car wash name",
+    "businessNamePlaceholder": "e.g. Sparkle Auto Spa",
+    "branchName": "Branch name",
+    "branchNamePlaceholder": "e.g. Westlands",
+    "location": "Location",
+    "locationPlaceholder": "e.g. Waiyaki Way, Nairobi",
+    "servicesHelp": "These appear as quick buttons when entering cars.",
+    "serviceName": "Service",
+    "servicePrice": "Price (KES)",
+    "addService": "Add service",
+    "removeService": "Remove {{name}}",
+    "washersHelp": "Washers don't use the app. Their pay is calculated from the cars they wash.",
+    "washerName": "Washer name",
+    "payType": "Pay type",
+    "payTypes": {
+      "per_car": "Per car",
+      "percentage": "Percentage",
+      "flat": "Flat salary"
+    },
+    "amountPerCar": "KES per car",
+    "percent": "Percent of wash price",
+    "salary": "Salary (KES)",
+    "period": "Every",
+    "periods": {
+      "day": "Day",
+      "week": "Week",
+      "month": "Month"
+    },
+    "addWasher": "Add washer",
+    "removeWasher": "Remove {{name}}",
+    "clerkHelp": "The clerk enters the book at the end of the day. They'll sign in with this number.",
+    "clerkName": "Clerk name",
+    "clerkPhone": "Clerk phone number",
+    "inviteClerk": "Invite a clerk now",
+    "finish": "Finish setup",
+    "creating": "Setting up…",
+    "created": "{{name}} is ready."
+  },
+  "guard": {
+    "forbiddenTitle": "You don't have access to this page",
+    "forbiddenBody": "Your role ({{role}}) can't open this screen. Ask the owner if you need access."
+  },
+  "placeholder": {
+    "body": "This screen is part of step {{step}} of the build plan.",
+    "next": "Navigation, role guards and layout are already wired up."
+  },
+  "pages": {
+    "dashboard": "Dashboard",
+    "entries": "Daily entries",
+    "import": "Import from book photo",
+    "reconcile": "M-Pesa reconciliation",
+    "washers": "Washers and commissions",
+    "washerDetail": "Washer details",
+    "expenses": "Expenses",
+    "reports": "Reports",
+    "customers": "Customers and loyalty",
+    "audit": "Audit log",
+    "closeDay": "Close the day",
+    "platformTenants": "Tenants",
+    "platformTenantDetail": "Tenant details",
+    "platformMetrics": "Platform metrics",
+    "platformFlags": "Feature flags"
+  },
+  "states": {
+    "emptyTitle": "Nothing here yet",
+    "loadingLabel": "Loading content"
+  },
+  "status": {
+    "cash": "Cash",
+    "mpesa": "M-Pesa",
+    "matched": "Matched",
+    "paid": "Paid",
+    "unpaid": "Unpaid",
+    "pending": "Pending",
+    "lowConfidence": "Check this",
+    "mismatch": "Mismatch",
+    "error": "Error",
+    "synced": "Synced",
+    "offline": "Offline",
+    "closed": "Closed",
+    "open": "Open"
+  },
+  "plans": {
+    "names": {
+      "starter": "Starter",
+      "pro": "Pro",
+      "multi_branch": "Multi-branch"
+    },
+    "branchLimit_one": "{{count}} branch",
+    "branchLimit_other": "Up to {{count}} branches",
+    "features": {
+      "entries": "Daily entries, works offline",
+      "reconcile": "M-Pesa reconciliation",
+      "commissions": "Washer commissions",
+      "closing": "Day closing and cash count",
+      "photoImport": "Book photo import",
+      "reports": "Reports with CSV and PDF export",
+      "whatsapp": "Share summaries to WhatsApp",
+      "loyalty": "Customer loyalty",
+      "multiBranch": "Several branches in one account",
+      "auditApprovals": "Owner approval for edits to closed days"
+    }
+  },
+  "landing": {
+    "meta": {
+      "title": "WashDesk | Car wash management made for Kenya",
+      "description": "Turn the paper car wash book into accurate totals, automatic washer commissions and M-Pesa reconciliation. The first month is free."
+    },
+    "nav": {
+      "label": "Page sections",
+      "features": "Features",
+      "howItWorks": "How it works",
+      "pricing": "Pricing",
+      "faq": "FAQ",
+      "login": "Login",
+      "startFree": "Start free month",
+      "dashboard": "Go to dashboard",
+      "menu": "Open navigation menu"
+    },
+    "hero": {
+      "eyebrow": "Built for car washes in Kenya",
+      "title": "Stop doing the car wash books by hand",
+      "body": "Keep the paper book your washers already use. WashDesk turns it into accurate daily totals, washer commissions and M-Pesa reconciliation, ready on your phone.",
+      "primaryCta": "Start free month",
+      "whatsappCta": "Chat on WhatsApp",
+      "note": "First month free. No card needed. Pay by M-Pesa when you are ready.",
+      "whatsappMessage": "Hello WashDesk, I would like to learn more about the free month for my car wash."
+    },
+    "preview": {
+      "label": "WashDesk owner dashboard preview",
+      "branch": "Sparkle Auto Spa · Westlands",
+      "today": "Today",
+      "revenue": "Revenue",
+      "vsYesterday": "{{value}} vs yesterday",
+      "cars": "Cars washed",
+      "cash": "Cash",
+      "mpesa": "M-Pesa",
+      "alertTitle": "M-Pesa short by {{amount}}",
+      "alertBody": "KCB 456Y is written as M-Pesa but no payment arrived.",
+      "closeDay": "Close day"
+    },
+    "problem": {
+      "eyebrow": "The paper book is not the problem",
+      "title": "The work after the book is",
+      "body": "At closing time, somebody still has to add every line, work out each washer's pay and compare the book with M-Pesa. One missed line changes the cash you expect.",
+      "items": {
+        "totals": {
+          "title": "Daily totals take too long",
+          "body": "Adding dozens of handwritten lines by calculator is slow and easy to get wrong."
+        },
+        "mpesa": {
+          "title": "M-Pesa gaps hide in the statement",
+          "body": "A car can be marked M-Pesa even when the payment never reached your till."
+        },
+        "commissions": {
+          "title": "Washer pay creates disputes",
+          "body": "Per-car, percentage and salary calculations should not depend on one person's notebook."
+        }
+      }
+    },
+    "how": {
+      "title": "How it works",
+      "subtitle": "Nothing changes for the washers. WashDesk starts when the day's book is ready.",
+      "steps": {
+        "book": {
+          "title": "Washers write in the book",
+          "body": "They record the plate, service, price, washer and payment method exactly as they do now."
+        },
+        "enter": {
+          "title": "Your clerk enters the day",
+          "body": "Enter each car with large, fast controls or photograph the book page for review. It works offline."
+        },
+        "review": {
+          "title": "You get the complete picture",
+          "body": "See revenue, expected cash, commissions and every M-Pesa issue, then close and lock the day."
+        }
+      }
+    },
+    "features": {
+      "title": "One clear answer at the end of every day",
+      "subtitle": "WashDesk handles the calculations and checks that normally happen after closing.",
+      "items": {
+        "commissions": {
+          "title": "Automatic commissions",
+          "body": "Calculate per-car, percentage or flat pay for every washer, with a clear payment history."
+        },
+        "reconcile": {
+          "title": "M-Pesa reconciliation",
+          "body": "Upload a till or paybill statement. WashDesk matches payments to cars and isolates the issues."
+        },
+        "whatsapp": {
+          "title": "Daily WhatsApp summary",
+          "body": "Share revenue, cars, cash, M-Pesa and issues in a summary that is ready for WhatsApp."
+        },
+        "photo": {
+          "title": "Photo-of-book reading",
+          "body": "Photograph a book page, review low-confidence cells and add the confirmed rows to the day."
+        },
+        "audit": {
+          "title": "Audit log",
+          "body": "See who changed each value. Edits to closed days require an owner's approval."
+        },
+        "offline": {
+          "title": "Works offline",
+          "body": "The clerk can keep entering cars without a connection. Entries sync when the internet returns."
+        }
+      }
+    },
+    "audience": {
+      "eyebrow": "One system, the right view for each person",
+      "title": "Made for the way a car wash actually runs",
+      "body": "Washers stay on paper. Staff get only the screens they need, and the owner keeps control.",
+      "items": {
+        "owner": {
+          "title": "Owner",
+          "body": "Check every branch from your phone, approve closed-day edits and see profit after expenses and commissions."
+        },
+        "manager": {
+          "title": "Manager",
+          "body": "Reconcile M-Pesa, manage washers, expenses, customers and reports without touching billing."
+        },
+        "clerk": {
+          "title": "Clerk",
+          "body": "Enter the book quickly, even offline, reconcile the day and complete the cash count."
+        }
+      }
+    },
+    "pricing": {
+      "title": "Simple monthly pricing in KES",
+      "subtitle": "The first month is free on every plan. No card required.",
+      "perMonth": "per month",
+      "firstMonth": "First month free",
+      "popular": "Most popular",
+      "choose": "Start {{plan}} free",
+      "everythingIn": "Everything in {{plan}}, plus:"
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "subtitle": "Straight answers before you start.",
+      "items": {
+        "paper": {
+          "question": "Do we have to stop using the paper book?",
+          "answer": "No. Washers keep using the book. A clerk enters the day's lines later, or reviews rows read from a photo of the page."
+        },
+        "washers": {
+          "question": "Do washers need phones or accounts?",
+          "answer": "No. Washers are records in WashDesk, not app users. Only the owner, managers and clerks sign in."
+        },
+        "offline": {
+          "question": "What happens when the internet is down?",
+          "answer": "Daily entries are saved on the clerk's phone first. They sync automatically when the connection returns."
+        },
+        "mpesa": {
+          "question": "How does M-Pesa matching work?",
+          "answer": "Upload the CSV statement from your till or paybill. WashDesk compares amount, time and any phone or plate reference, then puts uncertain matches in Issues for review."
+        },
+        "pricing": {
+          "question": "When do I pay?",
+          "answer": "Your first month is free. After that, choose a monthly plan and pay in KES by M-Pesa. There is no card requirement."
+        },
+        "branches": {
+          "question": "Can I manage more than one branch?",
+          "answer": "Yes. The Multi-branch plan keeps all branches under one owner account, with a switcher and branch-level reports."
+        }
+      }
+    },
+    "cta": {
+      "title": "Know exactly how today went",
+      "body": "Start your free month and set up your services, prices and washers in about five minutes.",
+      "button": "Start free month",
+      "whatsapp": "Ask us on WhatsApp"
+    },
+    "lead": {
+      "title": "Start your free month",
+      "body": "Tell us about your car wash. We will contact you to help set up your first branch.",
+      "name": "Your name",
+      "namePlaceholder": "Grace Wanjiku",
+      "carWash": "Car wash name",
+      "carWashPlaceholder": "Sparkle Auto Spa",
+      "phone": "Phone number",
+      "phonePlaceholder": "0712 345 678",
+      "branches": "Number of branches",
+      "branchesError": "Enter a number from 1 to 50.",
+      "submit": "Request free month",
+      "submitting": "Sending request…",
+      "privacy": "By submitting, you agree that WashDesk may contact you about setting up your account.",
+      "successTitle": "Your request is in",
+      "successBody": "Thank you, {{name}}. We will call {{phone}} to help set up {{carWash}}.",
+      "another": "Submit another car wash",
+      "error": "We could not save your request. Check the details and try again."
+    },
+    "footer": {
+      "tagline": "Car wash books, totals and M-Pesa in one place.",
+      "contact": "Contact",
+      "privacy": "Privacy policy",
+      "terms": "Terms",
+      "language": "Language",
+      "rights": "© {{year}} WashDesk. Made for car washes in Kenya."
+    },
+    "legal": {
+      "back": "Back to WashDesk",
+      "updated": "Last updated: 20 December 2026",
+      "privacyTitle": "Privacy policy",
+      "privacyIntro": "WashDesk stores the business information needed to run your car wash, including staff, entries, payments, expenses and customer details you choose to add.",
+      "privacyDataTitle": "Information we collect",
+      "privacyDataBody": "We collect account and business details, operational records entered by your team, device and sync information, and contact details submitted through this website.",
+      "privacyUseTitle": "How we use it",
+      "privacyUseBody": "We use this information to provide WashDesk, calculate your reports, sync offline entries, secure the service, provide support and contact people who request a free month.",
+      "privacyControlTitle": "Your control",
+      "privacyControlBody": "You can update business records in the app and ask us to export or delete your account data. Closed-day changes remain in the audit log for accountability.",
+      "termsTitle": "Terms of service",
+      "termsIntro": "These terms govern your use of WashDesk during the free month and on a paid plan.",
+      "termsServiceTitle": "Using the service",
+      "termsServiceBody": "You are responsible for accurate entries, authorised user access and checking reconciliation issues before closing a day. WashDesk supports your records but does not replace your bank or M-Pesa statement.",
+      "termsBillingTitle": "Free month and billing",
+      "termsBillingBody": "The first month is free. Continued use requires a paid monthly plan in KES. Plan limits, including branch limits, apply to the selected plan.",
+      "termsAvailabilityTitle": "Availability and data",
+      "termsAvailabilityBody": "We work to keep WashDesk available and to sync offline records safely. You should retain source records and exported reports needed for your own legal, tax or business requirements."
+    }
+  }
+}

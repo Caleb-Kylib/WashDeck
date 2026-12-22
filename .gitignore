@@ -1,0 +1,86 @@
+# Dependencies
+/node_modules/
+
+# Vite and production output
+/dist/
+/dev-dist/
+/dist-ssr/
+/.vite/
+
+# TypeScript and tool caches
+*.tsbuildinfo
+/.cache/
+/.tmp/
+/tmp/
+.eslintcache
+.stylelintcache
+.turbo/
+.parcel-cache/
+
+# Test and browser-runner output
+/coverage/
+/test-results/
+/playwright-report/
+/blob-report/
+/cypress/screenshots/
+/cypress/videos/
+
+# Environment files and local overrides
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Local databases, dumps, and generated reports
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.dump
+/stats.html
+
+# Local Supabase state (keep supabase migrations and config tracked)
+/.supabase/
+/supabase/.temp/
+
+# Kiro local settings (keep .kiro/steering, hooks, and agents trackable)
+/.kiro/settings/mcp.json
+/.kiro/cache/
+/.kiro/logs/
+
+# IDE and editor-local files
+/.vscode/
+/.idea/
+*.code-workspace
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*~
+
+# OS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+# Credentials and signing material
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Package-manager archives
+*.tgz

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0F766E" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="WashDesk" />
+    <meta name="description" content="Turn the paper car wash book into accurate daily totals, automatic washer commissions and M-Pesa reconciliation. The first month is free." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://washdesk.co.ke/" />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="WashDesk" />
+    <meta property="og:url" content="https://washdesk.co.ke/" />
+    <meta property="og:title" content="WashDesk | Car wash management made for Kenya" />
+    <meta property="og:description" content="Stop doing the car wash books by hand. Get accurate totals, automatic commissions and M-Pesa reconciliation." />
+    <meta property="og:image" content="https://washdesk.co.ke/og-image.svg" />
+    <meta property="og:image:type" content="image/svg+xml" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_KE" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="WashDesk | Car wash management made for Kenya" />
+    <meta name="twitter:description" content="Stop doing the car wash books by hand. Accurate totals, commissions and M-Pesa reconciliation." />
+    <meta name="twitter:image" content="https://washdesk.co.ke/og-image.svg" />
+
+    <title>WashDesk | Car wash management made for Kenya</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "WashDesk",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, iOS, Android",
+        "description": "Car wash management for Kenya with offline daily entries, washer commissions and M-Pesa reconciliation.",
+        "url": "https://washdesk.co.ke/",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "KES",
+          "lowPrice": "1500",
+          "highPrice": "4500",
+          "offerCount": "3"
+        }
+      }
+    </script>
+    <script>
+      // Apply the saved theme before first paint to avoid a light/dark flash.
+      try {
+        var ui = JSON.parse(localStorage.getItem('washdesk-ui') || '{}');
+        var theme = (ui.state && ui.state.theme) || 'light';
+        var dark = theme === 'dark' || (theme === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        if (dark) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

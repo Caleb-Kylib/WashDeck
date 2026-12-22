@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">WashDesk car wash management</title>
+  <desc id="desc">Stop doing the car wash books by hand. Daily totals, washer commissions and M-Pesa reconciliation.</desc>
+  <rect width="1200" height="630" fill="#F5F7F7"/>
+  <circle cx="1040" cy="90" r="260" fill="#CCFBF1"/>
+  <circle cx="110" cy="610" r="230" fill="#D1FAE5"/>
+  <g transform="translate(76 76)">
+    <rect width="72" height="72" rx="18" fill="#0F766E"/>
+    <path d="M36 14C27 27 20 35 20 46a16 16 0 0 0 32 0c0-11-7-19-16-32z" fill="#fff"/>
+    <text x="92" y="51" font-family="Inter,Arial,sans-serif" font-weight="750" font-size="42" fill="#172126">WashDesk</text>
+  </g>
+  <text x="76" y="250" font-family="Inter,Arial,sans-serif" font-weight="780" font-size="62" fill="#172126">
+    <tspan x="76" dy="0">Stop doing the car wash</tspan>
+    <tspan x="76" dy="76">books by hand</tspan>
+  </text>
+  <text x="76" y="446" font-family="Inter,Arial,sans-serif" font-size="28" fill="#536064">
+    Daily totals · Washer commissions · M-Pesa reconciliation
+  </text>
+  <g transform="translate(795 164)">
+    <rect width="330" height="380" rx="34" fill="#172126"/>
+    <rect x="10" y="10" width="310" height="360" rx="25" fill="#fff"/>
+    <text x="34" y="57" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#172126">Sparkle Auto Spa</text>
+    <text x="34" y="103" font-family="Inter,Arial,sans-serif" font-size="14" fill="#667276">Revenue today</text>
+    <text x="34" y="137" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="750" fill="#172126">KES 31,400</text>
+    <rect x="34" y="173" width="242" height="80" rx="14" fill="#F0FDFA"/>
+    <path d="M56 230l38-22 42 9 42-34 48 12 34-28" fill="none" stroke="#0F766E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="34" y="281" width="242" height="58" rx="14" fill="#FEF2F2"/>
+    <circle cx="61" cy="310" r="12" fill="#DC2626"/>
+    <text x="84" y="315" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#B91C1C">M-Pesa short by KES 800</text>
+  </g>
+</svg>
