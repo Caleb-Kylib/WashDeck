@@ -29,7 +29,7 @@ export default function LeadForm() {
 
   if (result) {
     return (
-      <Card className="border-success/30 bg-success-soft text-success-text shadow-lg">
+      <Card className="border-success/30 bg-success-soft/95 text-success-text shadow-2xl backdrop-blur">
         <CardContent className="flex min-h-[390px] flex-col items-center justify-center gap-4 p-6 text-center lg:p-8">
           <CheckCircle2 className="h-12 w-12" aria-hidden="true" />
           <div className="space-y-2">
@@ -57,10 +57,10 @@ export default function LeadForm() {
   }
 
   return (
-    <Card className="shadow-lg">
+    <Card className="border-primary-foreground/20 bg-card/95 text-card-foreground shadow-2xl backdrop-blur">
       <Form {...form}>
         <form onSubmit={form.handleSubmit(submit)} noValidate>
-          <CardHeader>
+          <CardHeader className="border-b bg-gradient-to-r from-secondary/70 via-card to-warning-soft/70">
             <CardTitle className="text-xl">{t('landing.lead.title')}</CardTitle>
             <CardDescription>{t('landing.lead.body')}</CardDescription>
           </CardHeader>

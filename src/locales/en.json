@@ -284,6 +284,7 @@
     },
     "nav": {
       "label": "Page sections",
+      "why": "Why WashDesk",
       "features": "Features",
       "howItWorks": "How it works",
       "pricing": "Pricing",
@@ -291,7 +292,11 @@
       "login": "Login",
       "startFree": "Start free month",
       "dashboard": "Go to dashboard",
-      "menu": "Open navigation menu"
+      "menu": "Open navigation menu",
+      "announcement": "Your first month is free",
+      "announcementCta": "Get started",
+      "kenya": "Made for Kenya",
+      "whatsapp": "WhatsApp"
     },
     "hero": {
       "eyebrow": "Built for car washes in Kenya",
@@ -300,7 +305,19 @@
       "primaryCta": "Start free month",
       "whatsappCta": "Chat on WhatsApp",
       "note": "First month free. No card needed. Pay by M-Pesa when you are ready.",
-      "whatsappMessage": "Hello WashDesk, I would like to learn more about the free month for my car wash."
+      "whatsappMessage": "Hello WashDesk, I would like to learn more about the free month for my car wash.",
+      "proofsLabel": "WashDesk benefits",
+      "proofs": {
+        "offline": "Works offline",
+        "mpesa": "M-Pesa ready",
+        "setup": "5-minute setup"
+      },
+      "stats": {
+        "washers": "phones needed for washers",
+        "roles": "clear staff roles",
+        "languages": "English and Kiswahili",
+        "offline": "offline entry available"
+      }
     },
     "preview": {
       "label": "WashDesk owner dashboard preview",
@@ -313,7 +330,12 @@
       "mpesa": "M-Pesa",
       "alertTitle": "M-Pesa short by {{amount}}",
       "alertBody": "KCB 456Y is written as M-Pesa but no payment arrived.",
-      "closeDay": "Close day"
+      "closeDay": "Close day",
+      "matched": "38 M-Pesa payments matched",
+      "synced": "All entries synced",
+      "ownerView": "Owner overview",
+      "weeklyRevenue": "Revenue this week",
+      "topWashers": "Top washers"
     },
     "problem": {
       "eyebrow": "The paper book is not the problem",
@@ -353,6 +375,7 @@
       }
     },
     "features": {
+      "eyebrow": "Built around the end-of-day workflow",
       "title": "One clear answer at the end of every day",
       "subtitle": "WashDesk handles the calculations and checks that normally happen after closing.",
       "items": {
@@ -386,6 +409,7 @@
       "eyebrow": "One system, the right view for each person",
       "title": "Made for the way a car wash actually runs",
       "body": "Washers stay on paper. Staff get only the screens they need, and the owner keeps control.",
+      "permissions": "Role-based access keeps every screen focused",
       "items": {
         "owner": {
           "title": "Owner",
@@ -402,6 +426,7 @@
       }
     },
     "pricing": {
+      "eyebrow": "Start with no risk",
       "title": "Simple monthly pricing in KES",
       "subtitle": "The first month is free on every plan. No card required.",
       "perMonth": "per month",
@@ -411,8 +436,10 @@
       "everythingIn": "Everything in {{plan}}, plus:"
     },
     "faq": {
+      "eyebrow": "Answers before you start",
       "title": "Frequently asked questions",
       "subtitle": "Straight answers before you start.",
+      "ask": "Ask another question",
       "items": {
         "paper": {
           "question": "Do we have to stop using the paper book?",
@@ -444,7 +471,12 @@
       "title": "Know exactly how today went",
       "body": "Start your free month and set up your services, prices and washers in about five minutes.",
       "button": "Start free month",
-      "whatsapp": "Ask us on WhatsApp"
+      "whatsapp": "Ask us on WhatsApp",
+      "proofs": {
+        "setup": "Guided first-branch setup",
+        "card": "No card required",
+        "support": "Kenyan phone and WhatsApp support"
+      }
     },
     "lead": {
       "title": "Start your free month",
@@ -467,7 +499,14 @@
     },
     "footer": {
       "tagline": "Car wash books, totals and M-Pesa in one place.",
+      "product": "Product",
+      "solutions": "Solutions",
       "contact": "Contact",
+      "whatsapp": "Chat on WhatsApp",
+      "location": "Nairobi, Kenya",
+      "status": "All systems ready",
+      "builtFor": "Built for car washes in Kenya",
+      "backToTop": "Back to top",
       "privacy": "Privacy policy",
       "terms": "Terms",
       "language": "Language",

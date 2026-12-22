@@ -284,6 +284,7 @@
     },
     "nav": {
       "label": "Sehemu za ukurasa",
+      "why": "Kwa nini WashDesk",
       "features": "Vipengele",
       "howItWorks": "Jinsi inavyofanya kazi",
       "pricing": "Bei",
@@ -291,7 +292,11 @@
       "login": "Ingia",
       "startFree": "Anza mwezi wa bure",
       "dashboard": "Nenda kwenye dashibodi",
-      "menu": "Fungua menyu"
+      "menu": "Fungua menyu",
+      "announcement": "Mwezi wako wa kwanza ni bure",
+      "announcementCta": "Anza sasa",
+      "kenya": "Kwa car wash za Kenya",
+      "whatsapp": "WhatsApp"
     },
     "hero": {
       "eyebrow": "Imetengenezwa kwa car wash za Kenya",
@@ -300,7 +305,19 @@
       "primaryCta": "Anza mwezi wa bure",
       "whatsappCta": "Ongea nasi WhatsApp",
       "note": "Mwezi wa kwanza ni bure. Kadi haihitajiki. Lipa kwa M-Pesa ukiwa tayari.",
-      "whatsappMessage": "Habari WashDesk, ningependa kujua zaidi kuhusu mwezi wa bure kwa car wash yangu."
+      "whatsappMessage": "Habari WashDesk, ningependa kujua zaidi kuhusu mwezi wa bure kwa car wash yangu.",
+      "proofsLabel": "Faida za WashDesk",
+      "proofs": {
+        "offline": "Inafanya bila mtandao",
+        "mpesa": "Tayari kwa M-Pesa",
+        "setup": "Kuweka kwa dakika 5"
+      },
+      "stats": {
+        "washers": "simu zinazohitajika kwa waoshaji",
+        "roles": "majukumu ya wafanyakazi yaliyo wazi",
+        "languages": "Kiingereza na Kiswahili",
+        "offline": "kuingiza bila mtandao"
+      }
     },
     "preview": {
       "label": "Mfano wa dashibodi ya mmiliki wa WashDesk",
@@ -313,7 +330,12 @@
       "mpesa": "M-Pesa",
       "alertTitle": "M-Pesa imepungua {{amount}}",
       "alertBody": "KCB 456Y imeandikwa M-Pesa lakini hakuna malipo yaliyofika.",
-      "closeDay": "Funga siku"
+      "closeDay": "Funga siku",
+      "matched": "Malipo 38 ya M-Pesa yamelinganishwa",
+      "synced": "Maingizo yote yametumwa",
+      "ownerView": "Muhtasari wa mmiliki",
+      "weeklyRevenue": "Mapato ya wiki hii",
+      "topWashers": "Waoshaji bora"
     },
     "problem": {
       "eyebrow": "Kitabu cha karatasi si tatizo",
@@ -353,6 +375,7 @@
       }
     },
     "features": {
+      "eyebrow": "Imejengwa kuzunguka kazi ya mwisho wa siku",
       "title": "Jibu moja wazi mwisho wa kila siku",
       "subtitle": "WashDesk inafanya hesabu na ukaguzi unaofanyika baada ya kufunga.",
       "items": {
@@ -386,6 +409,7 @@
       "eyebrow": "Mfumo mmoja, mwonekano sahihi kwa kila mtu",
       "title": "Imetengenezwa kwa jinsi car wash inavyoendeshwa",
       "body": "Waoshaji wanabaki kwenye karatasi. Wafanyakazi wanaona skrini wanazohitaji tu, na mmiliki anabaki na udhibiti.",
+      "permissions": "Ruhusa za majukumu zinaweka kila skrini wazi na rahisi",
       "items": {
         "owner": {
           "title": "Mmiliki",
@@ -402,6 +426,7 @@
       }
     },
     "pricing": {
+      "eyebrow": "Anza bila hatari",
       "title": "Bei rahisi za kila mwezi kwa KES",
       "subtitle": "Mwezi wa kwanza ni bure kwa kila mpango. Kadi haihitajiki.",
       "perMonth": "kwa mwezi",
@@ -411,8 +436,10 @@
       "everythingIn": "Kila kitu kwenye {{plan}}, pamoja na:"
     },
     "faq": {
+      "eyebrow": "Majibu kabla uanze",
       "title": "Maswali yanayoulizwa mara kwa mara",
       "subtitle": "Majibu ya moja kwa moja kabla uanze.",
+      "ask": "Uliza swali jingine",
       "items": {
         "paper": {
           "question": "Je, lazima tuache kutumia kitabu cha karatasi?",
@@ -444,7 +471,12 @@
       "title": "Jua kwa uhakika siku ya leo iliendaje",
       "body": "Anza mwezi wako wa bure na uweke huduma, bei na waoshaji kwa takriban dakika tano.",
       "button": "Anza mwezi wa bure",
-      "whatsapp": "Tuulize WhatsApp"
+      "whatsapp": "Tuulize WhatsApp",
+      "proofs": {
+        "setup": "Msaada wa kuweka tawi la kwanza",
+        "card": "Kadi haihitajiki",
+        "support": "Msaada kwa simu na WhatsApp nchini Kenya"
+      }
     },
     "lead": {
       "title": "Anza mwezi wako wa bure",
@@ -467,7 +499,14 @@
     },
     "footer": {
       "tagline": "Kitabu cha car wash, jumla na M-Pesa mahali pamoja.",
+      "product": "Bidhaa",
+      "solutions": "Suluhisho",
       "contact": "Wasiliana nasi",
+      "whatsapp": "Ongea nasi WhatsApp",
+      "location": "Nairobi, Kenya",
+      "status": "Mifumo yote iko tayari",
+      "builtFor": "Imejengwa kwa car wash za Kenya",
+      "backToTop": "Rudi juu",
       "privacy": "Sera ya faragha",
       "terms": "Masharti",
       "language": "Lugha",

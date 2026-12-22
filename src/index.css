@@ -156,3 +156,116 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+@layer components {
+  .landing-reveal {
+    opacity: 0;
+    transition:
+      opacity 700ms cubic-bezier(0.22, 1, 0.36, 1),
+      transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+    will-change: opacity, transform;
+  }
+
+  .landing-reveal[data-direction='up'] {
+    transform: translate3d(0, 28px, 0);
+  }
+
+  .landing-reveal[data-direction='left'] {
+    transform: translate3d(-32px, 0, 0);
+  }
+
+  .landing-reveal[data-direction='right'] {
+    transform: translate3d(32px, 0, 0);
+  }
+
+  .landing-reveal[data-direction='scale'] {
+    transform: scale(0.96);
+  }
+
+  .landing-reveal[data-visible='true'] {
+    opacity: 1;
+    transform: none;
+  }
+
+  .landing-mesh {
+    background-image:
+      radial-gradient(circle at 12% 18%, hsl(var(--primary) / 0.2), transparent 32%),
+      radial-gradient(circle at 88% 12%, hsl(var(--warning) / 0.16), transparent 28%),
+      radial-gradient(circle at 72% 86%, hsl(var(--success) / 0.14), transparent 30%),
+      linear-gradient(180deg, hsl(var(--background)), hsl(var(--secondary) / 0.42));
+  }
+
+  .landing-dot-grid {
+    background-image: radial-gradient(hsl(var(--foreground) / 0.1) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+
+  .landing-card-shine {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+  }
+
+  .landing-card-shine::before {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    content: '';
+    background: linear-gradient(130deg, transparent 15%, hsl(var(--card) / 0.6) 45%, transparent 75%);
+    transform: translateX(-120%);
+    transition: transform 800ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .landing-card-shine:hover::before {
+    transform: translateX(120%);
+  }
+
+  .landing-float {
+    animation: landing-float 6s ease-in-out infinite;
+  }
+
+  .landing-float-delayed {
+    animation: landing-float 7s 1.2s ease-in-out infinite;
+  }
+
+  .landing-pulse {
+    animation: landing-pulse 2.6s ease-in-out infinite;
+  }
+
+  .landing-chart-bar {
+    transform: scaleY(0.05);
+    transform-origin: bottom;
+    transition: transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--bar-delay, 0ms);
+  }
+
+  [data-visible='true'] .landing-chart-bar {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes landing-float {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(0, -12px, 0); }
+}
+
+@keyframes landing-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 hsl(var(--success) / 0); }
+  50% { box-shadow: 0 0 0 8px hsl(var(--success) / 0.12); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .landing-reveal,
+  .landing-chart-bar {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .landing-float,
+  .landing-float-delayed,
+  .landing-pulse {
+    animation: none !important;
+  }
+}
