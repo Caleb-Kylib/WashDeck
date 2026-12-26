@@ -160,7 +160,49 @@
     "demoUse": "Tumia {{name}}",
     "welcomeBack": "Karibu, {{name}}",
     "signedOut": "Umetoka.",
-    "checkingSession": "Inakagua kuingia kwako…"
+    "checkingSession": "Inakagua kuingia kwako…",
+    "backHome": "Rudi kwenye ukurasa wa kwanza",
+    "privacyNote": "Nambari yako ya simu inatumika tu kuingia kwa usalama na mawasiliano ya akaunti.",
+    "phoneHint": "Weka tarakimu 9 baada ya +254, kwa mfano 712 345 678.",
+    "onlineRequired": "Unahitaji mtandao ili kuingia. Kuingiza bila mtandao kunafanya kazi baada ya kuingia.",
+    "noPassword": "Hakuna nenosiri la kukumbuka. Tunathibitisha simu hii kwa msimbo wa mara moja.",
+    "stepLabel": "Hatua {{current}} kati ya {{total}}",
+    "otpHint": "Msimbo una tarakimu sita na unaweza kubandikwa kutoka SMS.",
+    "didNotReceive": "Hujapokea msimbo?",
+    "demoInstruction": "Chagua jukumu kutuma msimbo wake wa majaribio na kuendelea.",
+    "demoBadge": "Jaribio",
+    "demoCodeLabel": "Msimbo wa kuingia wa jaribio",
+    "useDemoCode": "Tumia msimbo",
+    "demoBusinesses": {
+      "sparkle": "Sparkle Auto Spa",
+      "platform": "Jukwaa la WashDesk"
+    },
+    "story": {
+      "eyebrow": "Ufikiaji salama kwa timu yako",
+      "title": "Takwimu za siku yako, tayari unapoingia",
+      "body": "Wamiliki, mameneja na makarani wanapata zana zinazowafaa. Waoshaji wanaendelea kutumia kitabu cha karatasi.",
+      "benefits": {
+        "book": {
+          "title": "Endelea na utaratibu wa kitabu",
+          "body": "Timu yako inaingiza siku baada ya waoshaji kumaliza kuandika."
+        },
+        "mpesa": {
+          "title": "Ona matatizo ya M-Pesa wazi",
+          "body": "Malipo yanayokosekana na yasiyo na uhakika yanatengwa ili yakaguliwe."
+        },
+        "offline": {
+          "title": "Endelea kuingiza bila mtandao",
+          "body": "Baada ya kuingia, maingizo yanahifadhiwa kwenye simu na kutumwa baadaye."
+        }
+      }
+    },
+    "preview": {
+      "branch": "Mfano wa siku iliyofungwa",
+      "closed": "Imefungwa",
+      "revenue": "Mapato",
+      "cars": "Magari",
+      "issues": "Tatizo"
+    }
   },
   "onboarding": {
     "title": "Weka car wash yako",

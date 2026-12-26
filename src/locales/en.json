@@ -160,7 +160,49 @@
     "demoUse": "Use {{name}}",
     "welcomeBack": "Welcome, {{name}}",
     "signedOut": "You've signed out.",
-    "checkingSession": "Checking your session…"
+    "checkingSession": "Checking your session…",
+    "backHome": "Back to homepage",
+    "privacyNote": "Your phone number is used only for secure sign-in and account communication.",
+    "phoneHint": "Enter the 9 digits after +254, for example 712 345 678.",
+    "onlineRequired": "You need an internet connection to sign in. Offline entry works after you are signed in.",
+    "noPassword": "No password to remember. We verify this phone with a one-time code.",
+    "stepLabel": "Step {{current}} of {{total}}",
+    "otpHint": "The code has six digits and can be pasted from your SMS.",
+    "didNotReceive": "Didn't receive the code?",
+    "demoInstruction": "Choose a role to send its demo code and continue.",
+    "demoBadge": "Demo",
+    "demoCodeLabel": "Demo sign-in code",
+    "useDemoCode": "Use code",
+    "demoBusinesses": {
+      "sparkle": "Sparkle Auto Spa",
+      "platform": "WashDesk platform"
+    },
+    "story": {
+      "eyebrow": "Secure access for your team",
+      "title": "Your daily numbers, ready when you sign in",
+      "body": "Owners, managers and clerks each get the right tools. Washers keep using the paper book.",
+      "benefits": {
+        "book": {
+          "title": "Keep the book workflow",
+          "body": "Your team enters the day after the washers finish writing."
+        },
+        "mpesa": {
+          "title": "See M-Pesa issues clearly",
+          "body": "Missing and uncertain payments are separated for review."
+        },
+        "offline": {
+          "title": "Continue entering offline",
+          "body": "Once signed in, entries save on the phone and sync later."
+        }
+      }
+    },
+    "preview": {
+      "branch": "Example closed day",
+      "closed": "Closed",
+      "revenue": "Revenue",
+      "cars": "Cars",
+      "issues": "Issue"
+    }
   },
   "onboarding": {
     "title": "Set up your car wash",

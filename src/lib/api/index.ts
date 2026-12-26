@@ -8,10 +8,12 @@ import type { Api } from './types';
 
 export * from './types';
 
-const mode = import.meta.env.VITE_API_MODE ?? 'mock';
+export const apiMode = import.meta.env.VITE_API_MODE ?? 'mock';
+/** Every mode except the explicit Supabase mode uses the in-browser mock API. */
+export const isMockApiMode = apiMode !== 'supabase';
 
 async function createApi(): Promise<Api> {
-  if (mode === 'supabase') {
+  if (apiMode === 'supabase') {
     const url = import.meta.env.VITE_SUPABASE_URL;
     const key = import.meta.env.VITE_SUPABASE_ANON_KEY;
     if (!url || !key) throw new Error('VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY are required when VITE_API_MODE=supabase');

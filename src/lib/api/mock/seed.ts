@@ -14,13 +14,14 @@ import type { MockDb } from './db';
 
 export const MOCK_OTP = '123456';
 /** Bump when the seed shape changes so stale localStorage snapshots are replaced. */
-export const MOCK_DB_VERSION = 1;
+export const MOCK_DB_VERSION = 2;
 
 const T = (date: string, time = '08:00') => `${date}T${time}:00.000+03:00`;
 
 export function createSeed(): MockDb {
   return {
     version: MOCK_DB_VERSION,
+    seededFor: '2026-12-22',
     tenants: [
       {
         id: 't_sparkle',
@@ -114,6 +115,43 @@ export function createSeed(): MockDb {
       { id: 'sub_splash', tenantId: 't_splash', plan: 'starter', status: 'trialing', priceKes: 1500, branchLimit: 1, currentPeriodEnd: T('2026-12-20'), createdAt: T('2026-11-20') },
     ],
     invoices: [],
+    payouts: [],
+    settings: [
+      {
+        tenantId: 't_sparkle',
+        notifications: {
+          dailySummary: true,
+          mismatchAlerts: true,
+          closingReminder: true,
+          channel: 'whatsapp',
+          recipientPhone: '254712345678',
+          summaryTime: '20:00',
+        },
+        mpesa: { accountType: 'paybill', matchWindowMinutes: 45, requireReference: false },
+      },
+      {
+        tenantId: 't_splash',
+        notifications: {
+          dailySummary: true,
+          mismatchAlerts: true,
+          closingReminder: false,
+          channel: 'sms',
+          recipientPhone: '254712345678',
+          summaryTime: '19:30',
+        },
+        mpesa: { accountType: 'till', matchWindowMinutes: 45, requireReference: false },
+      },
+    ],
+    featureFlags: [
+      { key: 'photo_import', description: 'Read rows from a photographed book page', enabled: true, tenantOverrides: {} },
+      { key: 'whatsapp_summary', description: 'Share daily summaries to WhatsApp', enabled: true, tenantOverrides: {} },
+      { key: 'loyalty', description: 'Customer visits and loyalty rewards', enabled: true, tenantOverrides: {} },
+    ],
+    messageUsage: [
+      { tenantId: 't_sparkle', month: '2026-12', sms: 18, whatsapp: 42 },
+      { tenantId: 't_splash', month: '2026-12', sms: 6, whatsapp: 9 },
+    ],
+    stkRequests: [],
     sessions: {},
   };
 }

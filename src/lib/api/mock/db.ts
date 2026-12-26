@@ -70,6 +70,42 @@ export interface MockDb {
 
 const STORAGE_KEY = 'washdesk-mock-db';
 
+const REQUIRED_ARRAYS = [
+  'tenants',
+  'branches',
+  'users',
+  'memberships',
+  'services',
+  'washers',
+  'washEntries',
+  'mpesaTransactions',
+  'reconciliations',
+  'expenses',
+  'dailyClosings',
+  'editRequests',
+  'customers',
+  'auditEvents',
+  'subscriptions',
+  'invoices',
+  'payouts',
+  'settings',
+  'featureFlags',
+  'messageUsage',
+  'stkRequests',
+] as const satisfies readonly (keyof MockDb)[];
+
+function isUsableSnapshot(value: unknown): value is MockDb {
+  if (!value || typeof value !== 'object') return false;
+  const candidate = value as Partial<MockDb>;
+  return (
+    candidate.version === MOCK_DB_VERSION &&
+    typeof candidate.seededFor === 'string' &&
+    candidate.sessions !== null &&
+    typeof candidate.sessions === 'object' &&
+    REQUIRED_ARRAYS.every((key) => Array.isArray(candidate[key]))
+  );
+}
+
 let db: MockDb | null = null;
 
 function hasStorage(): boolean {
@@ -86,11 +122,14 @@ export function getDb(): MockDb {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (raw) {
       try {
-        const parsed = JSON.parse(raw) as MockDb;
-        if (parsed.version === MOCK_DB_VERSION) {
+        const parsed: unknown = JSON.parse(raw);
+        if (isUsableSnapshot(parsed)) {
           db = parsed;
           return db;
         }
+        // A stale snapshot can break authentication (notably a missing sessions
+        // map). Discard it and seed the current schema instead of accepting a
+        // version number without checking the shape.
       } catch {
         // Corrupt or old snapshot: fall through and reseed.
       }
