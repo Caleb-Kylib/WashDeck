@@ -62,6 +62,33 @@
 
     --radius-card: 16px;
     --radius-control: 12px;
+
+    /*
+     * Marketing palette (homepage only). DEFAULT tones are for fills, icons
+     * and decoration; *-soft are tinted surfaces; *-text are AA-contrast text
+     * colours for use on *-soft surfaces. Ink is a dark surface that stays
+     * dark in both themes.
+     */
+    --brand-violet: 252 83% 63%;
+    --brand-violet-soft: 250 100% 96%;
+    --brand-violet-text: 252 62% 40%;
+    --brand-sky: 199 89% 48%;
+    --brand-sky-soft: 199 100% 94%;
+    --brand-sky-text: 201 90% 27%;
+    --brand-coral: 350 89% 62%;
+    --brand-coral-soft: 352 100% 95%;
+    --brand-coral-text: 345 75% 38%;
+    --brand-sun: 43 96% 56%;
+    --brand-sun-soft: 48 100% 91%;
+    --brand-sun-text: 28 85% 28%;
+    --brand-lime: 142 69% 48%;
+    --brand-lime-soft: 141 79% 93%;
+    --brand-lime-text: 142 72% 24%;
+    --brand-aqua: 174 72% 42%;
+    --brand-aqua-soft: 171 77% 92%;
+    --brand-aqua-text: 175 80% 22%;
+    --brand-ink: 246 42% 13%;
+    --brand-ink-foreground: 240 40% 97%;
   }
 
   .dark {
@@ -113,6 +140,27 @@
     --sidebar-foreground: 180 12% 93%;
     --sidebar-active: 176 30% 17%;
     --sidebar-active-foreground: 173 50% 85%;
+
+    --brand-violet: 252 90% 72%;
+    --brand-violet-soft: 252 40% 18%;
+    --brand-violet-text: 252 100% 86%;
+    --brand-sky: 199 89% 58%;
+    --brand-sky-soft: 200 55% 15%;
+    --brand-sky-text: 199 95% 78%;
+    --brand-coral: 350 90% 68%;
+    --brand-coral-soft: 350 45% 17%;
+    --brand-coral-text: 350 100% 84%;
+    --brand-sun: 45 96% 62%;
+    --brand-sun-soft: 40 50% 15%;
+    --brand-sun-text: 45 100% 75%;
+    --brand-lime: 142 65% 55%;
+    --brand-lime-soft: 142 40% 14%;
+    --brand-lime-text: 142 70% 72%;
+    --brand-aqua: 172 66% 50%;
+    --brand-aqua-soft: 174 45% 14%;
+    --brand-aqua-text: 170 70% 72%;
+    --brand-ink: 246 40% 9%;
+    --brand-ink-foreground: 240 40% 97%;
   }
 
   * {
@@ -266,6 +314,99 @@
   .landing-float,
   .landing-float-delayed,
   .landing-pulse {
+    animation: none !important;
+  }
+}
+
+/*
+ * Homepage theme. Scoped to the marketing root so the app keeps its teal
+ * brand. Overrides the semantic tokens that buttons, badges and focus rings
+ * use, so shared components pick up the violet primary automatically.
+ */
+@layer base {
+  .landing-theme {
+    --background: 240 33% 98%;
+    --primary: 250 72% 52%;
+    --primary-hover: 252 70% 44%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 250 100% 96%;
+    --secondary-foreground: 252 62% 34%;
+    --accent: 250 60% 95%;
+    --accent-foreground: 252 62% 30%;
+    --ring: 250 72% 52%;
+    --muted: 240 20% 94%;
+    --border: 245 25% 89%;
+  }
+
+  .dark .landing-theme {
+    --background: 245 30% 7%;
+    --card: 246 28% 11%;
+    --primary: 252 90% 74%;
+    --primary-hover: 252 90% 80%;
+    --primary-foreground: 246 42% 10%;
+    --secondary: 252 35% 19%;
+    --secondary-foreground: 252 100% 88%;
+    --accent: 250 30% 18%;
+    --accent-foreground: 252 100% 90%;
+    --ring: 252 90% 74%;
+    --muted: 245 22% 16%;
+    --border: 245 20% 21%;
+  }
+}
+
+@layer components {
+  .landing-mesh-vivid {
+    background-image:
+      radial-gradient(circle at 10% 15%, hsl(var(--brand-violet) / 0.22), transparent 32%),
+      radial-gradient(circle at 90% 8%, hsl(var(--brand-sun) / 0.28), transparent 28%),
+      radial-gradient(circle at 82% 80%, hsl(var(--brand-sky) / 0.24), transparent 32%),
+      radial-gradient(circle at 22% 88%, hsl(var(--brand-coral) / 0.18), transparent 30%),
+      linear-gradient(180deg, hsl(var(--background)), hsl(var(--brand-violet-soft) / 0.6));
+  }
+
+  /* Soap bubbles rising through the hero. Decorative only. */
+  .landing-bubble {
+    position: absolute;
+    bottom: -60px;
+    border-radius: 9999px;
+    border: 1px solid hsl(var(--brand-sky) / 0.35);
+    background: radial-gradient(
+      circle at 30% 30%,
+      hsl(0 0% 100% / 0.9),
+      hsl(var(--brand-sky) / 0.25) 45%,
+      hsl(var(--brand-violet) / 0.12) 72%
+    );
+    opacity: 0;
+    animation: landing-bubble-rise var(--bubble-duration, 14s) linear infinite;
+    animation-delay: var(--bubble-delay, 0s);
+  }
+
+  /* Slowly moving gradient for accents (underlines, borders, progress). */
+  .landing-gradient-pan {
+    background-size: 200% 200%;
+    animation: landing-pan 8s ease-in-out infinite;
+  }
+}
+
+@keyframes landing-bubble-rise {
+  0% { transform: translate3d(0, 0, 0) scale(0.8); opacity: 0; }
+  10% { opacity: 0.9; }
+  50% { transform: translate3d(14px, -45vh, 0) scale(1); }
+  90% { opacity: 0.7; }
+  100% { transform: translate3d(-10px, -90vh, 0) scale(1.1); opacity: 0; }
+}
+
+@keyframes landing-pan {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .landing-bubble {
+    display: none;
+  }
+
+  .landing-gradient-pan {
     animation: none !important;
   }
 }

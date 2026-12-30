@@ -20,7 +20,7 @@ export default function DashboardPreview() {
   return (
     <Reveal direction="scale" delay={140} className="relative mx-auto w-full max-w-[590px]">
       <figure aria-label={t('landing.preview.label')} className="relative">
-        <div aria-hidden="true" className="absolute -inset-8 -z-10 rounded-[3rem] bg-gradient-to-br from-primary/25 via-success/10 to-warning/20 blur-3xl" />
+        <div aria-hidden="true" className="absolute -inset-8 -z-10 rounded-[3rem] bg-gradient-to-br from-brand-violet/30 via-brand-sky/20 to-brand-coral/25 blur-3xl" />
 
         <div className="landing-float absolute -left-3 top-16 z-20 hidden items-center gap-2 rounded-control border bg-card/95 px-3 py-2 text-xs font-semibold shadow-lg backdrop-blur sm:flex">
           <span className="flex h-7 w-7 items-center justify-center rounded-full bg-success-soft text-success-text">
@@ -56,10 +56,10 @@ export default function DashboardPreview() {
                 <Metric label={t('landing.preview.revenue')} tone="primary">
                   <AnimatedNumber value={cash + mpesa} format={money} />
                 </Metric>
-                <Metric label={t('landing.preview.cars')} tone="warning">
+                <Metric label={t('landing.preview.cars')} tone="sun">
                   <AnimatedNumber value={42} format={number} />
                 </Metric>
-                <Metric label={t('landing.preview.cash')} tone="muted">
+                <Metric label={t('landing.preview.cash')} tone="sky">
                   <AnimatedNumber value={cash} format={money} />
                 </Metric>
                 <Metric label={t('landing.preview.mpesa')} tone="success">
@@ -84,8 +84,8 @@ export default function DashboardPreview() {
                       <span
                         key={index}
                         className={cn(
-                          'landing-chart-bar flex-1 rounded-t-sm bg-gradient-to-t from-primary/35 to-primary/65',
-                          index === bars.length - 2 && 'from-primary to-success',
+                          'landing-chart-bar flex-1 rounded-t-sm bg-gradient-to-t from-brand-violet/45 to-brand-sky/70',
+                          index === bars.length - 2 && 'from-brand-violet to-brand-coral',
                         )}
                         style={{ height: `${height}%`, '--bar-delay': `${index * 65}ms` } as CSSProperties}
                       />
@@ -98,7 +98,7 @@ export default function DashboardPreview() {
                   </div>
                 </div>
 
-                <div className="rounded-control bg-gradient-to-b from-secondary to-card p-3 sm:p-4">
+                <div className="rounded-control bg-gradient-to-b from-brand-coral-soft to-card p-3 sm:p-4">
                   <p className="text-[11px] font-semibold text-muted-foreground">{t('landing.preview.topWashers')}</p>
                   <ul className="mt-3 space-y-3">
                     {[
@@ -107,7 +107,12 @@ export default function DashboardPreview() {
                       ['W', 'Wanjiru', 9],
                     ].map(([initial, name, cars], index) => (
                       <li key={String(name)} className="flex items-center gap-2 text-xs">
-                        <span className={cn('flex h-7 w-7 items-center justify-center rounded-full font-bold', index === 0 ? 'bg-primary text-primary-foreground' : 'bg-card text-foreground')}>
+                        <span
+                          className={cn(
+                            'flex h-7 w-7 items-center justify-center rounded-full font-bold text-brand-ink',
+                            ['bg-brand-sun', 'bg-brand-sky', 'bg-brand-lime'][index],
+                          )}
+                        >
                           {initial}
                         </span>
                         <span className="min-w-0 flex-1 truncate font-medium">{name}</span>
@@ -141,14 +146,14 @@ function Metric({
   children,
 }: {
   label: string;
-  tone: 'primary' | 'warning' | 'success' | 'muted';
+  tone: 'primary' | 'sun' | 'success' | 'sky';
   children: React.ReactNode;
 }) {
   const tones = {
-    primary: 'border-primary/20 bg-secondary text-secondary-foreground',
-    warning: 'border-warning/20 bg-warning-soft text-warning-text',
+    primary: 'border-brand-violet/25 bg-brand-violet-soft text-brand-violet-text',
+    sun: 'border-brand-sun/40 bg-brand-sun-soft text-brand-sun-text',
     success: 'border-success/20 bg-success-soft text-success-text',
-    muted: 'bg-card text-foreground',
+    sky: 'border-brand-sky/30 bg-brand-sky-soft text-brand-sky-text',
   };
   return (
     <div className={cn('min-w-0 rounded-control border p-2.5 sm:p-3', tones[tone])}>

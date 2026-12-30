@@ -346,6 +346,7 @@
       "body": "Endelea kutumia kitabu ambacho waoshaji wako wanatumia. WashDesk inakigeuza kuwa jumla sahihi za siku, kamisheni za waoshaji na ulinganisho wa M-Pesa, tayari kwenye simu yako.",
       "primaryCta": "Anza mwezi wa bure",
       "whatsappCta": "Ongea nasi WhatsApp",
+      "guideLink": "Mgeni kwa programu? Ona jinsi inavyofanya kazi",
       "note": "Mwezi wa kwanza ni bure. Kadi haihitajiki. Lipa kwa M-Pesa ukiwa tayari.",
       "whatsappMessage": "Habari WashDesk, ningependa kujua zaidi kuhusu mwezi wa bure kwa car wash yangu.",
       "proofsLabel": "Faida za WashDesk",
@@ -399,8 +400,10 @@
       }
     },
     "how": {
+      "eyebrow": "Kwa ufupi",
       "title": "Jinsi inavyofanya kazi",
       "subtitle": "Hakuna kinachobadilika kwa waoshaji. WashDesk inaanza wakati kitabu cha siku kiko tayari.",
+      "guideCta": "Ona mwongozo wa kina hatua kwa hatua",
       "steps": {
         "book": {
           "title": "Waoshaji wanaandika kwenye kitabu",
@@ -414,6 +417,246 @@
           "title": "Unaona picha kamili",
           "body": "Ona mapato, pesa inayotarajiwa, kamisheni na kila tatizo la M-Pesa, kisha funga na ufunge siku."
         }
+      }
+    },
+    "walkthrough": {
+      "eyebrow": "Mwongozo kamili",
+      "title": "Jinsi WashDesk inavyofanya kazi, kuanzia gari la kwanza hadi shilingi ya mwisho",
+      "subtitle": "Chagua maelezo yanayokufaa. Yote mawili yanaeleza mfumo uleule.",
+      "modeLabel": "Aina ya maelezo",
+      "modes": {
+        "simple": "Maelezo rahisi",
+        "technical": "Maelezo ya kiufundi"
+      },
+      "modesHint": {
+        "simple": "Bila maneno magumu. Kinachotokea, na unachofanya.",
+        "technical": "Jinsi data, usawazishaji na hesabu zinavyofanya kazi."
+      },
+      "stageListLabel": "Hatua za siku ya WashDesk",
+      "who": "Nani",
+      "when": "Lini",
+      "previous": "Hatua iliyopita",
+      "next": "Hatua inayofuata",
+      "stageOf": "Hatua {{current}} kati ya {{total}}",
+      "stages": {
+        "setup": {
+          "title": "Weka car wash yako mara moja",
+          "who": "Mmiliki",
+          "when": "Mara moja, takriban dakika 5",
+          "simple": {
+            "body": "Iambie WashDesk unachouza na wanaokufanyia kazi. Unafanya hivi mara moja tu, na unaweza kubadilisha baadaye.",
+            "points": {
+              "one": "Ongeza huduma na bei zako, kwa mfano Basic Wash KES 500.",
+              "two": "Ongeza kila mwoshaji na jinsi unavyomlipa: kwa gari, kwa asilimia au mshahara.",
+              "three": "Mwalike karani kwa nambari yake ya simu. Ataingia kwa msimbo wa SMS."
+            }
+          },
+          "technical": {
+            "body": "Kila car wash ni mteja (tenant) mwenye tawi moja au zaidi. Huduma, bei na kanuni za malipo ya waoshaji zinahifadhiwa kwa kila biashara na tawi.",
+            "points": {
+              "one": "Kanuni za malipo: kiasi maalum cha KES kwa gari, asilimia ya bei iliyolipwa, au mshahara wa siku, wiki au mwezi.",
+              "two": "Majukumu ya mmiliki, meneja na karani yanaamua skrini na vitendo ambavyo kila mtu anaweza kutumia.",
+              "three": "Kuingia hakuhitaji nenosiri: msimbo wa SMS wa mara moja unathibitisha nambari ya simu."
+            }
+          }
+        },
+        "book": {
+          "title": "Waoshaji wanaendelea kuandika kwenye kitabu",
+          "who": "Waoshaji",
+          "when": "Siku nzima",
+          "simple": {
+            "body": "Hakuna kinachobadilika kwa waoshaji wako. Wanaandika kila gari kwenye kitabu cha karatasi, kama wanavyofanya leo.",
+            "points": {
+              "one": "Namba ya gari, huduma, bei na jina la mwoshaji.",
+              "two": "Kama mteja alilipa taslimu au M-Pesa.",
+              "three": "Waoshaji hawahitaji simu, akaunti wala mafunzo."
+            }
+          },
+          "technical": {
+            "body": "Kitabu cha karatasi kinabaki kuwa rekodi ya msingi. Waoshaji wanahifadhiwa kama rekodi, si watumiaji, kwa hiyo hakuna akaunti za ziada wala vifaa vya kusimamia.",
+            "points": {
+              "one": "Kila mstari wa kitabu unakuwa ingizo moja: namba ya gari, huduma, mwoshaji, njia ya malipo, kiasi na saa (si lazima).",
+              "two": "Saa zilizoandikwa kwenye kitabu zinasaidia kulinganisha M-Pesa baadaye.",
+              "three": "Namba za magari zinasawazishwa, kwa hiyo \"kda 123x\" na \"KDA 123X\" zinahesabiwa kama gari moja."
+            }
+          }
+        },
+        "entry": {
+          "title": "Karani anaingiza siku",
+          "who": "Karani",
+          "when": "Jioni, takriban dakika 15–20",
+          "simple": {
+            "body": "Mwisho wa siku, karani ananakili kitabu kwenye WashDesk kwa simu. Vitufe vikubwa vinafanya kazi iwe ya haraka.",
+            "points": {
+              "one": "Andika namba ya gari, gusa huduma, gusa mwoshaji, chagua Taslimu au M-Pesa, kisha gusa Ongeza gari.",
+              "two": "Au piga picha ya ukurasa wa kitabu na ukague mistari ambayo WashDesk imesoma.",
+              "three": "Hakuna mtandao? Endelea tu. Maingizo yanahifadhiwa kwenye simu na kutumwa baadaye."
+            }
+          },
+          "technical": {
+            "body": "Maingizo yanaandikwa kwanza kwenye kifaa, kisha usawazishaji wa nyuma unayatuma kwenye seva. Kila ingizo linapata kitambulisho cha kipekee kwenye simu.",
+            "points": {
+              "one": "Foleni ya bila mtandao kwenye IndexedDB ya kivinjari inajaribu tena yenyewe, kwa muda unaoongezeka (exponential backoff).",
+              "two": "Vitambulisho vya kipekee vinafanya kujaribu tena kuwe salama: ingizo moja halihifadhiwi mara mbili.",
+              "three": "Namba ya gari ikijirudia siku hiyo hiyo, unaonyeshwa onyo badala ya kuzuiwa."
+            }
+          }
+        },
+        "mpesa": {
+          "title": "Linganisha kitabu na M-Pesa",
+          "who": "Karani au meneja",
+          "when": "Jioni, takriban dakika 5",
+          "simple": {
+            "body": "Pakua taarifa yako ya M-Pesa na uipakie. WashDesk inaweka alama kwa kila malipo yanayolingana na gari na kukuonyesha yanayokosekana.",
+            "points": {
+              "one": "Kijani maana yake malipo na kitabu vinakubaliana.",
+              "two": "Nyekundu maana yake gari lililoandikwa M-Pesa halina malipo, au malipo hayana gari.",
+              "three": "Rekebisha tatizo kwa kugusa mara moja: linganisha, weka kama taslimu au weka alama."
+            }
+          },
+          "technical": {
+            "body": "Faili la CSV la taarifa linasomwa na safu zinatambuliwa kiotomatiki. Malipo yanalinganishwa na maingizo kwa kiasi, muda na rejeleo la simu au namba ya gari (si lazima).",
+            "points": {
+              "one": "Namba za risiti zinazojirudia zinaondolewa, na malipo yaliyogawanywa au pungufu yanatambuliwa.",
+              "two": "Ulinganisho usio na uhakika unawekwa kwenye orodha ya Matatizo ili mtu athibitishe.",
+              "three": "Taslimu inayotarajiwa = jumla ya kitabu − M-Pesa iliyopokelewa kweli."
+            }
+          }
+        },
+        "close": {
+          "title": "Hesabu pesa taslimu na ufunge siku",
+          "who": "Karani",
+          "when": "Jioni, takriban dakika 2",
+          "simple": {
+            "body": "Hesabu pesa taslimu kwenye droo na uandike kiasi. WashDesk inakuambia mara moja kama kuna upungufu au ziada, kisha inafunga siku.",
+            "points": {
+              "one": "Ona taslimu inayotarajiwa kabla ya kuhesabu.",
+              "two": "Upungufu unaonyeshwa kwa nyekundu, ziada kwa kijani.",
+              "three": "Baada ya kufunga, hakuna anayeweza kubadilisha siku kimyakimya."
+            }
+          },
+          "technical": {
+            "body": "Kufunga kunahifadhi takwimu za siku na tofauti ya taslimu, kisha siku inakuwa ya kusoma tu.",
+            "points": {
+              "one": "Tofauti ya taslimu = taslimu iliyohesabiwa − taslimu inayotarajiwa (baada ya matumizi ya taslimu).",
+              "two": "Mabadiliko kwenye siku iliyofungwa yanahitaji ombi linaloidhinishwa na mmiliki.",
+              "three": "Kila badiliko linaingia kwenye kumbukumbu ya ukaguzi pamoja na thamani ya zamani, thamani mpya na aliyebadilisha."
+            }
+          }
+        },
+        "review": {
+          "title": "Mmiliki anaona matokeo",
+          "who": "Mmiliki",
+          "when": "Wakati wowote, mahali popote",
+          "simple": {
+            "body": "Fungua WashDesk kwenye simu yako, au soma muhtasari wa kila siku wa WhatsApp. Unaona pesa, magari na kiasi ambacho kila mwoshaji amepata.",
+            "points": {
+              "one": "Mapato, taslimu, M-Pesa na magari yaliyooshwa kwa kila tawi.",
+              "two": "Malipo ya kila mwoshaji yameshahesabiwa. Weka alama ya kulipwa unapolipa.",
+              "three": "Ripoti za siku, wiki au mwezi, tayari kushiriki au kupakua."
+            }
+          },
+          "technical": {
+            "body": "Jumla, kamisheni na faida zinahesabiwa kutoka kwenye maingizo kwa shilingi kamili, kwa hiyo hesabu zinalingana kila mara.",
+            "points": {
+              "one": "Kamisheni zinafuata kanuni ya malipo ya kila mwoshaji; faida = mapato − kamisheni − matumizi.",
+              "two": "Ripoti zinapakuliwa kama CSV na PDF, na muhtasari unatumwa kupitia kiungo cha WhatsApp.",
+              "three": "Saa zote ni za Nairobi, kwa hiyo siku daima inamaanisha saa 24 zilezile."
+            }
+          }
+        }
+      },
+      "example": {
+        "title": "Fuata gari moja ndani ya WashDesk",
+        "subtitle": "Mfano halisi wa kinachotokea kwa mstari mmoja wa kitabu.",
+        "pause": "Simamisha",
+        "play": "Endelea",
+        "steps": {
+          "book": {
+            "title": "Imeandikwa kwenye kitabu",
+            "detail": "KDA 123X · Full Wash · Juma · M-Pesa · KES 800 · 10:00"
+          },
+          "entry": {
+            "title": "Imeingizwa na karani",
+            "detail": "Imehifadhiwa kwenye simu saa 19:05, imetumwa saa 19:06"
+          },
+          "match": {
+            "title": "Imelinganishwa na M-Pesa",
+            "detail": "Risiti SLK4H7X2QP · KES 800 · imepokelewa 10:04"
+          },
+          "result": {
+            "title": "Imehesabiwa kila mahali",
+            "detail": "Juma anapata KES 150 · jumla ya siku inajumuisha KES 800"
+          }
+        }
+      },
+      "glossary": {
+        "title": "Maneno tunayotumia, kwa lugha rahisi",
+        "items": {
+          "reconciliation": {
+            "term": "Ulinganisho",
+            "meaning": "Kukagua kwamba pesa uliyopokea inalingana na kilichoandikwa kwenye kitabu."
+          },
+          "sync": {
+            "term": "Kusawazisha",
+            "meaning": "Kutuma maingizo yaliyohifadhiwa kwenye simu kwa WashDesk mtandao ukirudi."
+          },
+          "offline": {
+            "term": "Bila mtandao",
+            "meaning": "Hakuna intaneti. Bado unaweza kuingiza magari."
+          },
+          "commission": {
+            "term": "Kamisheni",
+            "meaning": "Kiasi ambacho mwoshaji amepata, kinachohesabiwa kutoka kanuni yake ya malipo."
+          },
+          "closing": {
+            "term": "Kufunga siku",
+            "meaning": "Kuhesabu pesa taslimu na kufunga rekodi za siku."
+          },
+          "audit": {
+            "term": "Kumbukumbu ya ukaguzi",
+            "meaning": "Historia ya kila badiliko: nani alibadilisha nini, na lini."
+          }
+        }
+      },
+      "underHood": {
+        "title": "Kwa ndani",
+        "items": {
+          "offline": {
+            "title": "Programu inayofanya bila mtandao",
+            "body": "Programu ya wavuti inayosakinishwa (PWA) inayoendelea kufanya kazi bila intaneti."
+          },
+          "sync": {
+            "title": "Usawazishaji salama",
+            "body": "Foleni ya ndani yenye kujaribu tena na vitambulisho vya kipekee, ili kitu kisipotee wala kuhifadhiwa mara mbili."
+          },
+          "money": {
+            "title": "Pesa kamili",
+            "body": "Kiasi chote ni shilingi kamili za Kenya, kwa hiyo jumla hazibadiliki."
+          },
+          "matching": {
+            "title": "Ulinganisho makini",
+            "body": "Kulinganisha kwa kiasi, muda na rejeleo, pamoja na hatua ya ukaguzi wa mtu."
+          },
+          "access": {
+            "title": "Ruhusa kwa majukumu",
+            "body": "Ruhusa za mmiliki, meneja na karani kwenye kila skrini na kitendo."
+          },
+          "history": {
+            "title": "Historia kamili",
+            "body": "Kila badiliko linahifadhiwa, na siku zilizofungwa zinabadilika tu kwa idhini ya mmiliki."
+          }
+        }
+      },
+      "needs": {
+        "title": "Unachohitaji kuanza",
+        "items": {
+          "phone": "Simu janja au kompyuta yenye intaneti ya kuingia",
+          "prices": "Orodha ya huduma na bei zako",
+          "washers": "Majina ya waoshaji wako na jinsi unavyowalipa",
+          "mpesa": "Ufikiaji wa taarifa ya till au paybill yako ya M-Pesa"
+        },
+        "note": "Hiyo tu. Hakuna vifaa vipya, na hakuna mafunzo kwa waoshaji."
       }
     },
     "features": {
@@ -543,6 +786,7 @@
       "tagline": "Kitabu cha car wash, jumla na M-Pesa mahali pamoja.",
       "product": "Bidhaa",
       "solutions": "Suluhisho",
+      "guide": "Mwongozo wa kina",
       "contact": "Wasiliana nasi",
       "whatsapp": "Ongea nasi WhatsApp",
       "location": "Nairobi, Kenya",

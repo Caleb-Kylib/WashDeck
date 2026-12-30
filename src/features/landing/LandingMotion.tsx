@@ -3,7 +3,7 @@ import { cn } from '@/lib/utils';
 
 export type RevealDirection = 'up' | 'left' | 'right' | 'scale';
 
-function useReducedMotion(): boolean {
+export function useReducedMotion(): boolean {
   const [reduced, setReduced] = useState(() =>
     typeof window === 'undefined' ? false : window.matchMedia('(prefers-reduced-motion: reduce)').matches,
   );

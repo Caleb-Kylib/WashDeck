@@ -346,6 +346,7 @@
       "body": "Keep the paper book your washers already use. WashDesk turns it into accurate daily totals, washer commissions and M-Pesa reconciliation, ready on your phone.",
       "primaryCta": "Start free month",
       "whatsappCta": "Chat on WhatsApp",
+      "guideLink": "New to apps? See exactly how it works",
       "note": "First month free. No card needed. Pay by M-Pesa when you are ready.",
       "whatsappMessage": "Hello WashDesk, I would like to learn more about the free month for my car wash.",
       "proofsLabel": "WashDesk benefits",
@@ -399,8 +400,10 @@
       }
     },
     "how": {
+      "eyebrow": "The short version",
       "title": "How it works",
       "subtitle": "Nothing changes for the washers. WashDesk starts when the day's book is ready.",
+      "guideCta": "See the detailed step-by-step guide",
       "steps": {
         "book": {
           "title": "Washers write in the book",
@@ -414,6 +417,246 @@
           "title": "You get the complete picture",
           "body": "See revenue, expected cash, commissions and every M-Pesa issue, then close and lock the day."
         }
+      }
+    },
+    "walkthrough": {
+      "eyebrow": "The complete guide",
+      "title": "How WashDesk works, from the first car to the last shilling",
+      "subtitle": "Pick the explanation that suits you. Both describe exactly the same system.",
+      "modeLabel": "Explanation style",
+      "modes": {
+        "simple": "Simple explanation",
+        "technical": "Technical details"
+      },
+      "modesHint": {
+        "simple": "No jargon. What happens, and what you do.",
+        "technical": "How the data, sync and calculations work."
+      },
+      "stageListLabel": "Stages of a WashDesk day",
+      "who": "Who",
+      "when": "When",
+      "previous": "Previous stage",
+      "next": "Next stage",
+      "stageOf": "Stage {{current}} of {{total}}",
+      "stages": {
+        "setup": {
+          "title": "Set up your car wash once",
+          "who": "Owner",
+          "when": "Once, about 5 minutes",
+          "simple": {
+            "body": "Tell WashDesk what you sell and who works for you. You only do this once, and you can change it later.",
+            "points": {
+              "one": "Add your services and prices, for example Basic Wash KES 500.",
+              "two": "Add each washer and how you pay them: per car, a percentage or a salary.",
+              "three": "Invite your clerk with their phone number. They sign in with an SMS code."
+            }
+          },
+          "technical": {
+            "body": "Each car wash is a tenant with one or more branches. Services, prices and washer pay rules are stored per tenant and branch.",
+            "points": {
+              "one": "Pay rules: a fixed KES amount per car, a percentage of the price charged, or a flat day, week or month salary.",
+              "two": "Owner, manager and clerk roles control which screens and actions each person can use.",
+              "three": "Sign-in is passwordless: a one-time SMS code verifies the phone number."
+            }
+          }
+        },
+        "book": {
+          "title": "Washers keep writing in the book",
+          "who": "Washers",
+          "when": "All day",
+          "simple": {
+            "body": "Nothing changes for your washers. They write each car in the paper book, the same way they do today.",
+            "points": {
+              "one": "Number plate, service, price and the washer's name.",
+              "two": "Whether the customer paid cash or M-Pesa.",
+              "three": "Washers never need a phone, an account or training."
+            }
+          },
+          "technical": {
+            "body": "The paper book stays the source record. Washers are stored as records, not users, so there are no extra logins or devices to manage.",
+            "points": {
+              "one": "Each book line becomes one entry: plate, service, washer, payment method, amount and an optional time.",
+              "two": "Times written in the book improve M-Pesa matching later.",
+              "three": "Plates are normalised, so \"kda 123x\" and \"KDA 123X\" count as the same car."
+            }
+          }
+        },
+        "entry": {
+          "title": "The clerk enters the day",
+          "who": "Clerk",
+          "when": "Evening, about 15–20 minutes",
+          "simple": {
+            "body": "At the end of the day, the clerk copies the book into WashDesk on a phone. Big buttons make it quick.",
+            "points": {
+              "one": "Type the plate, tap the service, tap the washer, choose Cash or M-Pesa, then tap Add car.",
+              "two": "Or take a photo of the book page and check the rows WashDesk reads.",
+              "three": "No internet? Keep going. Entries are saved on the phone and sent later."
+            }
+          },
+          "technical": {
+            "body": "Entries are written to the device first, then a background sync sends them to the server. Each entry gets a unique ID on the phone.",
+            "points": {
+              "one": "An offline queue in the browser's IndexedDB retries automatically with exponential backoff.",
+              "two": "Unique IDs make retries safe: the same entry is never saved twice.",
+              "three": "A repeated plate on the same day shows a warning instead of blocking the entry."
+            }
+          }
+        },
+        "mpesa": {
+          "title": "Check the book against M-Pesa",
+          "who": "Clerk or manager",
+          "when": "Evening, about 5 minutes",
+          "simple": {
+            "body": "Download your M-Pesa statement and upload it. WashDesk ticks off every payment that matches a car and shows you what is missing.",
+            "points": {
+              "one": "Green means the payment and the book agree.",
+              "two": "Red means a car marked M-Pesa has no payment, or a payment has no car.",
+              "three": "Fix an issue with one tap: match it, mark it as cash or flag it."
+            }
+          },
+          "technical": {
+            "body": "The statement CSV is parsed with automatic column mapping. Payments are matched to entries by amount, time window and an optional phone or plate reference.",
+            "points": {
+              "one": "Duplicate receipt numbers are removed, and split or partial payments are detected.",
+              "two": "Low-confidence matches go to an Issues list for a person to confirm.",
+              "three": "Expected cash = book total − M-Pesa actually received."
+            }
+          }
+        },
+        "close": {
+          "title": "Count the cash and close the day",
+          "who": "Clerk",
+          "when": "Evening, about 2 minutes",
+          "simple": {
+            "body": "Count the cash in the drawer and type the amount. WashDesk tells you straight away if you are short or over, then locks the day.",
+            "points": {
+              "one": "See the expected cash before you count.",
+              "two": "Shortages show in red, surpluses in green.",
+              "three": "After closing, nobody can quietly change the day."
+            }
+          },
+          "technical": {
+            "body": "Closing stores the day's figures and the cash variance, then makes the day read-only.",
+            "points": {
+              "one": "Cash variance = counted cash − expected cash (after cash expenses).",
+              "two": "Changes to a closed day need an edit request approved by the owner.",
+              "three": "Every change goes into the audit log with the old value, the new value and who made it."
+            }
+          }
+        },
+        "review": {
+          "title": "The owner sees the results",
+          "who": "Owner",
+          "when": "Any time, from anywhere",
+          "simple": {
+            "body": "Open WashDesk on your phone, or read the daily WhatsApp summary. You see the money, the cars and what each washer has earned.",
+            "points": {
+              "one": "Revenue, cash, M-Pesa and cars washed for each branch.",
+              "two": "Each washer's pay is already worked out. Mark it paid when you pay.",
+              "three": "Reports by day, week or month, ready to share or download."
+            }
+          },
+          "technical": {
+            "body": "Totals, commissions and profit are calculated from the entries in whole shillings, so the numbers always add up exactly.",
+            "points": {
+              "one": "Commissions follow each washer's pay rule; profit = revenue − commissions − expenses.",
+              "two": "Reports export to CSV and PDF, and summaries share through a WhatsApp link.",
+              "three": "All times use Nairobi time, so a day always means the same 24 hours."
+            }
+          }
+        }
+      },
+      "example": {
+        "title": "Follow one car through WashDesk",
+        "subtitle": "A real example of what happens to a single line from the book.",
+        "pause": "Pause",
+        "play": "Play",
+        "steps": {
+          "book": {
+            "title": "Written in the book",
+            "detail": "KDA 123X · Full Wash · Juma · M-Pesa · KES 800 · 10:00"
+          },
+          "entry": {
+            "title": "Entered by the clerk",
+            "detail": "Saved on the phone at 19:05, synced at 19:06"
+          },
+          "match": {
+            "title": "Matched to M-Pesa",
+            "detail": "Receipt SLK4H7X2QP · KES 800 · received 10:04"
+          },
+          "result": {
+            "title": "Counted everywhere",
+            "detail": "Juma earns KES 150 · the day's total includes KES 800"
+          }
+        }
+      },
+      "glossary": {
+        "title": "Words we use, in plain language",
+        "items": {
+          "reconciliation": {
+            "term": "Reconciliation",
+            "meaning": "Checking that the money you received matches what the book says."
+          },
+          "sync": {
+            "term": "Sync",
+            "meaning": "Sending entries saved on the phone to WashDesk once the internet is back."
+          },
+          "offline": {
+            "term": "Offline",
+            "meaning": "No internet. You can still enter cars."
+          },
+          "commission": {
+            "term": "Commission",
+            "meaning": "What a washer has earned, worked out from their pay rule."
+          },
+          "closing": {
+            "term": "Closing the day",
+            "meaning": "Counting the cash and locking the day's records."
+          },
+          "audit": {
+            "term": "Audit log",
+            "meaning": "A history of every change: who changed what, and when."
+          }
+        }
+      },
+      "underHood": {
+        "title": "Under the hood",
+        "items": {
+          "offline": {
+            "title": "Offline-first app",
+            "body": "An installable web app (PWA) that keeps working without internet."
+          },
+          "sync": {
+            "title": "Safe sync",
+            "body": "A local queue with retries and unique IDs, so nothing is lost or saved twice."
+          },
+          "money": {
+            "title": "Exact money",
+            "body": "All amounts are whole Kenyan shillings, so totals never drift."
+          },
+          "matching": {
+            "title": "Careful matching",
+            "body": "Amount, time window and reference matching, with a review step for people."
+          },
+          "access": {
+            "title": "Role-based access",
+            "body": "Owner, manager and clerk permissions on every screen and action."
+          },
+          "history": {
+            "title": "Full history",
+            "body": "Every edit is logged, and closed days change only with owner approval."
+          }
+        }
+      },
+      "needs": {
+        "title": "What you need to start",
+        "items": {
+          "phone": "A smartphone or computer with internet for signing in",
+          "prices": "Your list of services and prices",
+          "washers": "Your washers' names and how you pay them",
+          "mpesa": "Access to your M-Pesa till or paybill statement"
+        },
+        "note": "That's all. No new hardware, and no training for washers."
       }
     },
     "features": {
@@ -543,6 +786,7 @@
       "tagline": "Car wash books, totals and M-Pesa in one place.",
       "product": "Product",
       "solutions": "Solutions",
+      "guide": "Detailed guide",
       "contact": "Contact",
       "whatsapp": "Chat on WhatsApp",
       "location": "Nairobi, Kenya",

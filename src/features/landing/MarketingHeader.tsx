@@ -9,7 +9,11 @@ import { cn } from '@/lib/utils';
 import { useActiveSection, useScrollProgress } from './LandingMotion';
 import { whatsAppUrl } from './contact';
 
-const SECTION_IDS = ['problem', 'how-it-works', 'features', 'pricing', 'faq'] as const;
+const SECTION_IDS = ['problem', 'how-it-works', 'walkthrough', 'features', 'pricing', 'faq'] as const;
+
+/** The detailed guide belongs to "How it works" in the navigation. */
+const isLinkActive = (linkId: string, active: string) =>
+  active === linkId || (linkId === 'how-it-works' && active === 'walkthrough');
 
 export default function MarketingHeader({ signedIn }: { signedIn: boolean }) {
   const { t } = useTranslation();
@@ -43,11 +47,15 @@ export default function MarketingHeader({ signedIn }: { signedIn: boolean }) {
 
   return (
     <header className="sticky top-0 z-40 pt-safe">
-      <div className="bg-gradient-to-r from-primary via-primary-hover to-success text-primary-foreground">
+      <div className="relative bg-brand-ink text-brand-ink-foreground">
+        <span
+          aria-hidden="true"
+          className="landing-gradient-pan absolute inset-x-0 bottom-0 h-0.5 bg-gradient-to-r from-brand-violet via-brand-coral to-brand-sun"
+        />
         <div className="mx-auto flex min-h-9 max-w-7xl items-center justify-center gap-2 px-4 py-1.5 text-center text-xs font-medium sm:text-sm">
-          <CheckCircle2 className="h-4 w-4 shrink-0" aria-hidden="true" />
+          <CheckCircle2 className="h-4 w-4 shrink-0 text-brand-lime" aria-hidden="true" />
           <span>{t('landing.nav.announcement')}</span>
-          <a className="inline-flex items-center gap-1 font-bold underline-offset-4 hover:underline" href="#get-started">
+          <a className="inline-flex items-center gap-1 font-bold text-brand-sun underline-offset-4 hover:underline" href="#get-started">
             {t('landing.nav.announcementCta')}
             <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
           </a>
@@ -63,14 +71,14 @@ export default function MarketingHeader({ signedIn }: { signedIn: boolean }) {
           >
             <Logo className="text-xl" />
           </Link>
-          <span className="hidden rounded-full border border-primary/20 bg-secondary px-2.5 py-1 text-[10px] font-bold uppercase tracking-widest text-secondary-foreground xl:inline-flex">
+          <span className="hidden rounded-full border border-brand-sun/40 bg-brand-sun-soft px-2.5 py-1 text-[10px] font-bold uppercase tracking-widest text-brand-sun-text xl:inline-flex">
             {t('landing.nav.kenya')}
           </span>
 
           <nav aria-label={t('landing.nav.label')} className="hidden flex-1 justify-center lg:flex">
             <ul className="flex items-center rounded-full border bg-card/75 p-1 shadow-sm">
               {links.map((link) => {
-                const selected = active === link.id;
+                const selected = isLinkActive(link.id, active);
                 return (
                   <li key={link.id}>
                     <a
@@ -136,7 +144,7 @@ export default function MarketingHeader({ signedIn }: { signedIn: boolean }) {
 
         <span
           aria-hidden="true"
-          className="absolute inset-x-0 bottom-0 h-0.5 origin-left bg-gradient-to-r from-primary via-success to-warning"
+          className="absolute inset-x-0 bottom-0 h-1 origin-left bg-gradient-to-r from-brand-violet via-brand-coral to-brand-sun"
           style={{ transform: `scaleX(${progress})` }}
         />
       </div>
@@ -167,7 +175,7 @@ export default function MarketingHeader({ signedIn }: { signedIn: boolean }) {
             ))}
           </ol>
 
-          <div className="mt-6 rounded-card bg-gradient-to-br from-secondary via-card to-warning-soft p-5">
+          <div className="mt-6 rounded-card bg-gradient-to-br from-brand-violet-soft via-card to-brand-sun-soft p-5">
             <p className="text-sm font-bold text-primary">{t('landing.nav.announcement')}</p>
             <p className="mt-1 text-sm text-muted-foreground">{t('landing.hero.note')}</p>
           </div>
