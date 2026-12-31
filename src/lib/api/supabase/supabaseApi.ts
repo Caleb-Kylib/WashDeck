@@ -22,7 +22,22 @@ import {
   washerSchema,
 } from '@/core/models';
 import { normalizeKenyanPhone } from '@/core/phone';
-import { ApiError, type Api, type MembershipDetail } from '../types';
+import { pending, pendingNamespace } from '../pending';
+import {
+  ApiError,
+  type Api,
+  type AuditApi,
+  type BillingApi,
+  type ClosingApi,
+  type CustomersApi,
+  type EntriesApi,
+  type ExpensesApi,
+  type MembershipDetail,
+  type MpesaApi,
+  type PayrollApi,
+  type PlatformApi,
+  type TeamApi,
+} from '../types';
 
 type Row = Record<string, unknown>;
 
@@ -141,11 +156,11 @@ export function createSupabaseApi(client: SupabaseClient): Api {
         return { tenant: tenantSchema.parse(toCamel(res.tenant)), branch: branchSchema.parse(toCamel(res.branch)) };
       },
 
-      async getSubscription(tenantId) {
-        const { data, error } = await client.from('subscriptions').select('*').eq('tenant_id', tenantId).maybeSingle();
-        fail(error);
-        return data ? subscriptionSchema.parse(toCamel(data as Row)) : null;
-      },
+      updateTenant: pending('tenancy.updateTenant'),
+      listBranches: pending('tenancy.listBranches'),
+      saveBranch: pending('tenancy.saveBranch'),
+      getSettings: pending('tenancy.getSettings'),
+      saveSettings: pending('tenancy.saveSettings'),
     },
 
     catalog: {
@@ -162,6 +177,50 @@ export function createSupabaseApi(client: SupabaseClient): Api {
         fail(error);
         return parseRows(washerSchema, data);
       },
+
+      saveService: pending('catalog.saveService'),
+      saveWasher: pending('catalog.saveWasher'),
     },
+
+    billing: {
+      async getSubscription(tenantId) {
+        const { data, error } = await client.from('subscriptions').select('*').eq('tenant_id', tenantId).maybeSingle();
+        fail(error);
+        return data ? subscriptionSchema.parse(toCamel(data as Row)) : null;
+      },
+      listInvoices: pending('billing.listInvoices'),
+      startStkPush: pending('billing.startStkPush'),
+      getStkStatus: pending('billing.getStkStatus'),
+    } satisfies BillingApi,
+
+    // Not built for Supabase yet. The schema and RLS are a Phase 6 proposal.
+    team: pendingNamespace<TeamApi>('team', { listMembers: true, invite: true, updateMember: true, removeMember: true }),
+    entries: pendingNamespace<EntriesApi>('entries', { list: true, upsert: true, search: true }),
+    expenses: pendingNamespace<ExpensesApi>('expenses', { list: true, create: true, remove: true }),
+    mpesa: pendingNamespace<MpesaApi>('mpesa', {
+      listTransactions: true,
+      importStatement: true,
+      getReconciliation: true,
+      saveReconciliation: true,
+    }),
+    closing: pendingNamespace<ClosingApi>('closing', {
+      list: true,
+      closeDay: true,
+      listEditRequests: true,
+      requestEdit: true,
+      decideEdit: true,
+    }),
+    payroll: pendingNamespace<PayrollApi>('payroll', { listPayouts: true, createPayout: true }),
+    customers: pendingNamespace<CustomersApi>('customers', { list: true, update: true, redeemFreeWash: true }),
+    audit: pendingNamespace<AuditApi>('audit', { list: true }),
+    platform: pendingNamespace<PlatformApi>('platform', {
+      listTenants: true,
+      getTenant: true,
+      setTenantStatus: true,
+      extendTrial: true,
+      getMetrics: true,
+      listFlags: true,
+      saveFlag: true,
+    }),
   };
 }

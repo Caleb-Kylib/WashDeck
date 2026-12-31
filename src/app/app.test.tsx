@@ -1,7 +1,7 @@
 import { render, screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { createMemoryRouter, RouterProvider } from 'react-router-dom';
-import { beforeEach, describe, expect, it } from 'vitest';
+import { beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import '@/lib/i18n';
 import { resetDb } from '@/lib/api/mock/db';
 import { useSessionStore } from '@/lib/stores/session';
@@ -26,6 +26,23 @@ async function signIn(phone: string) {
   await user.type(await screen.findByLabelText('6-digit code'), '123456');
   return user;
 }
+
+// Routes are lazy-loaded. Compile the chunks these tests visit up front, so
+// each test measures app behaviour rather than first-time module transforms.
+beforeAll(async () => {
+  await Promise.all([
+    import('@/features/auth/LoginPage'),
+    import('@/features/auth/OnboardingPage'),
+    import('@/features/auth/guards'),
+    import('./AppShell'),
+    import('./AppIndex'),
+    import('./ApplicationProviders'),
+    import('@/features/dashboard/DashboardPage'),
+    import('@/features/entries/EntriesPage'),
+    import('@/features/reconcile/ReconcilePage'),
+    import('@/lib/api/mock/mockApi'),
+  ]);
+}, 60_000);
 
 beforeEach(() => {
   resetDb();

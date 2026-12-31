@@ -7,7 +7,23 @@ import { nowIso } from '@/core/dates';
 import type { AuditEvent, Membership, Tenant, User } from '@/core/models';
 import { normalizeKenyanPhone } from '@/core/phone';
 import { newId } from '@/lib/uuid';
-import { ApiError, type Api, type Me, type MembershipDetail } from '../types';
+import { pending, pendingNamespace } from '../pending';
+import {
+  ApiError,
+  type Api,
+  type AuditApi,
+  type BillingApi,
+  type ClosingApi,
+  type CustomersApi,
+  type EntriesApi,
+  type ExpensesApi,
+  type Me,
+  type MembershipDetail,
+  type MpesaApi,
+  type PayrollApi,
+  type PlatformApi,
+  type TeamApi,
+} from '../types';
 import { getDb, persistDb, type MockDb } from './db';
 import { MOCK_OTP } from './seed';
 
@@ -203,12 +219,12 @@ export function createMockApi({ getToken, latencyMs = 300 }: MockApiOptions): Ap
           { write: true },
         ),
 
-      getSubscription: (tenantId) =>
-        call((db) => {
-          const user = currentUser(db);
-          membershipFor(db, user.id, tenantId);
-          return db.subscriptions.find((s) => s.tenantId === tenantId) ?? null;
-        }),
+      // Built in Phase 5 (settings).
+      updateTenant: pending('tenancy.updateTenant'),
+      listBranches: pending('tenancy.listBranches'),
+      saveBranch: pending('tenancy.saveBranch'),
+      getSettings: pending('tenancy.getSettings'),
+      saveSettings: pending('tenancy.saveSettings'),
     },
 
     catalog: {
@@ -227,6 +243,53 @@ export function createMockApi({ getToken, latencyMs = 300 }: MockApiOptions): Ap
             .filter((w) => w.tenantId === tenantId && (!branchId || w.branchId === branchId))
             .sort((a, b) => a.name.localeCompare(b.name));
         }),
+
+      // Built in Phase 5 (settings).
+      saveService: pending('catalog.saveService'),
+      saveWasher: pending('catalog.saveWasher'),
     },
+
+    billing: {
+      getSubscription: (tenantId) =>
+        call((db) => {
+          const user = currentUser(db);
+          membershipFor(db, user.id, tenantId);
+          return db.subscriptions.find((s) => s.tenantId === tenantId) ?? null;
+        }),
+      // Built in Phase 5 (billing).
+      listInvoices: pending('billing.listInvoices'),
+      startStkPush: pending('billing.startStkPush'),
+      getStkStatus: pending('billing.getStkStatus'),
+    } satisfies BillingApi,
+
+    // Namespaces not built yet. Each phase replaces its stub with a real implementation.
+    team: pendingNamespace<TeamApi>('team', { listMembers: true, invite: true, updateMember: true, removeMember: true }),
+    entries: pendingNamespace<EntriesApi>('entries', { list: true, upsert: true, search: true }),
+    expenses: pendingNamespace<ExpensesApi>('expenses', { list: true, create: true, remove: true }),
+    mpesa: pendingNamespace<MpesaApi>('mpesa', {
+      listTransactions: true,
+      importStatement: true,
+      getReconciliation: true,
+      saveReconciliation: true,
+    }),
+    closing: pendingNamespace<ClosingApi>('closing', {
+      list: true,
+      closeDay: true,
+      listEditRequests: true,
+      requestEdit: true,
+      decideEdit: true,
+    }),
+    payroll: pendingNamespace<PayrollApi>('payroll', { listPayouts: true, createPayout: true }),
+    customers: pendingNamespace<CustomersApi>('customers', { list: true, update: true, redeemFreeWash: true }),
+    audit: pendingNamespace<AuditApi>('audit', { list: true }),
+    platform: pendingNamespace<PlatformApi>('platform', {
+      listTenants: true,
+      getTenant: true,
+      setTenantStatus: true,
+      extendTrial: true,
+      getMetrics: true,
+      listFlags: true,
+      saveFlag: true,
+    }),
   };
 }

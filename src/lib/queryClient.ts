@@ -2,7 +2,15 @@ import { MutationCache, QueryCache, QueryClient } from '@tanstack/react-query';
 import { isApiError } from '@/lib/api';
 import { useSessionStore } from '@/lib/stores/session';
 
-const NO_RETRY = new Set(['unauthorized', 'forbidden', 'not_found', 'validation', 'invalid_otp', 'invalid_phone']);
+const NO_RETRY = new Set([
+  'unauthorized',
+  'forbidden',
+  'not_found',
+  'validation',
+  'invalid_otp',
+  'invalid_phone',
+  'not_implemented',
+]);
 
 function onAnyError(error: unknown) {
   // A dead session anywhere signs the user out; RequireAuth then redirects to /login.

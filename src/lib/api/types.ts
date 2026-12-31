@@ -45,6 +45,7 @@ export type ApiErrorCode =
   | 'conflict'
   | 'day_closed'
   | 'plan_limit'
+  | 'not_implemented'
   | 'network'
   | 'unknown';
 
